@@ -1,245 +1,245 @@
 {
  "tour": "liv",
- "fetchedAt": "2026-11-23T23:21:32.696Z",
+ "fetchedAt": "2026-12-01T00:57:38.618Z",
  "method": "results-derived",
  "players": [
   {
    "name": "Jon Rahm",
-   "skill": 1.594,
+   "skill": 1.587,
    "rounds": 126,
    "rank": 1
   },
   {
    "name": "Bryson DeChambeau",
-   "skill": 1.246,
+   "skill": 1.24,
    "rounds": 127,
    "rank": 2
   },
   {
    "name": "Joaquín Niemann",
-   "skill": 1.026,
+   "skill": 1.02,
    "rounds": 128,
    "rank": 3
   },
   {
    "name": "Tyrrell Hatton",
-   "skill": 0.703,
+   "skill": 0.698,
    "rounds": 124,
    "rank": 4
   },
   {
    "name": "Scott Vincent",
-   "skill": 0.683,
+   "skill": 0.678,
    "rounds": 88,
    "rank": 5
   },
   {
    "name": "Thomas Detry",
-   "skill": 0.662,
+   "skill": 0.656,
    "rounds": 48,
    "rank": 6
   },
   {
    "name": "Lucas Herbert",
-   "skill": 0.594,
+   "skill": 0.589,
    "rounds": 128,
    "rank": 7
   },
   {
    "name": "David Puig",
-   "skill": 0.492,
+   "skill": 0.488,
    "rounds": 125,
    "rank": 8
   },
   {
    "name": "Cameron Smith",
-   "skill": 0.416,
+   "skill": 0.411,
    "rounds": 126,
    "rank": 9
   },
   {
    "name": "Abraham Ancer",
-   "skill": 0.407,
+   "skill": 0.403,
    "rounds": 128,
    "rank": 10
   },
   {
    "name": "Dean Burmester",
-   "skill": 0.401,
+   "skill": 0.397,
    "rounds": 128,
    "rank": 11
   },
   {
    "name": "Branden Grace",
-   "skill": 0.342,
+   "skill": 0.338,
    "rounds": 125,
    "rank": 12
   },
   {
    "name": "Marc Leishman",
-   "skill": 0.337,
+   "skill": 0.333,
    "rounds": 126,
    "rank": 13
   },
   {
    "name": "Sergio Garcia",
-   "skill": 0.333,
+   "skill": 0.329,
    "rounds": 128,
    "rank": 14
   },
   {
    "name": "Patrick Reed",
-   "skill": 0.323,
+   "skill": 0.317,
    "rounds": 80,
    "rank": 15
   },
   {
    "name": "Tom McKibbin",
-   "skill": 0.251,
+   "skill": 0.247,
    "rounds": 88,
    "rank": 16
   },
   {
    "name": "Richard T. Lee",
-   "skill": 0.193,
+   "skill": 0.189,
    "rounds": 47,
    "rank": 17
   },
   {
    "name": "Charles Howell III",
-   "skill": 0.183,
+   "skill": 0.179,
    "rounds": 116,
    "rank": 18
   },
   {
    "name": "Thomas Pieters",
-   "skill": 0.163,
+   "skill": 0.159,
    "rounds": 128,
    "rank": 19
   },
   {
    "name": "Harold Varner III",
-   "skill": 0.141,
+   "skill": 0.137,
    "rounds": 128,
    "rank": 20
   },
   {
    "name": "Byeong Hun An",
-   "skill": 0.087,
+   "skill": 0.083,
    "rounds": 48,
    "rank": 21
   },
   {
    "name": "Carlos Ortiz",
-   "skill": 0.075,
+   "skill": 0.071,
    "rounds": 128,
    "rank": 22
   },
   {
    "name": "Paul Casey",
-   "skill": 0.005,
+   "skill": 0.002,
    "rounds": 120,
    "rank": 23
   },
   {
    "name": "Dustin Johnson",
-   "skill": -0.01,
+   "skill": -0.013,
    "rounds": 128,
    "rank": 24
   },
   {
    "name": "Sebastián Muñoz",
-   "skill": -0.015,
+   "skill": -0.019,
    "rounds": 128,
    "rank": 25
   },
   {
    "name": "Victor Perez",
-   "skill": -0.03,
+   "skill": -0.034,
    "rounds": 44,
    "rank": 26
   },
   {
    "name": "Talor Gooch",
-   "skill": -0.031,
+   "skill": -0.034,
    "rounds": 128,
    "rank": 27
   },
   {
    "name": "Laurie Canter",
-   "skill": -0.032,
+   "skill": -0.036,
    "rounds": 54,
    "rank": 28
   },
   {
    "name": "Josele Ballester",
-   "skill": -0.144,
+   "skill": -0.147,
    "rounds": 67,
    "rank": 29
   },
   {
    "name": "Caleb Surratt",
-   "skill": -0.18,
+   "skill": -0.183,
    "rounds": 128,
    "rank": 30
   },
   {
    "name": "Louis Oosthuizen",
-   "skill": -0.219,
+   "skill": -0.222,
    "rounds": 117,
    "rank": 31
   },
   {
    "name": "Charl Schwartzel",
-   "skill": -0.302,
+   "skill": -0.304,
    "rounds": 128,
    "rank": 32
   },
   {
    "name": "Young-han Song",
-   "skill": -0.305,
+   "skill": -0.308,
    "rounds": 51,
    "rank": 33
   },
   {
    "name": "Bubba Watson",
-   "skill": -0.415,
+   "skill": -0.418,
    "rounds": 128,
    "rank": 34
   },
   {
    "name": "Brooks Koepka",
-   "skill": -0.431,
+   "skill": -0.433,
    "rounds": 78,
    "rank": 35
   },
   {
    "name": "Brendan Steele",
-   "skill": -0.446,
+   "skill": -0.448,
    "rounds": 128,
    "rank": 36
   },
   {
    "name": "Richard Bland",
-   "skill": -0.471,
+   "skill": -0.474,
    "rounds": 128,
    "rank": 37
   },
   {
    "name": "Peter Uihlein",
-   "skill": -0.509,
+   "skill": -0.512,
    "rounds": 128,
    "rank": 38
   },
   {
    "name": "Elvis Smylie",
-   "skill": -0.539,
+   "skill": -0.541,
    "rounds": 36,
    "rank": 39
   },
   {
    "name": "Lee Westwood",
-   "skill": -0.555,
+   "skill": -0.557,
    "rounds": 120,
    "rank": 40
   },
@@ -251,37 +251,37 @@
   },
   {
    "name": "Anirban Lahiri",
-   "skill": -0.618,
+   "skill": -0.621,
    "rounds": 128,
    "rank": 42
   },
   {
    "name": "Jinichiro Kozuma",
-   "skill": -0.629,
+   "skill": -0.63,
    "rounds": 64,
    "rank": 43
   },
   {
    "name": "Martin Vorster",
-   "skill": -0.63,
+   "skill": -0.631,
    "rounds": 8,
    "rank": 44
   },
   {
    "name": "Adrian Meronk",
-   "skill": -0.652,
+   "skill": -0.654,
    "rounds": 128,
    "rank": 45
   },
   {
    "name": "Ian Poulter",
-   "skill": -0.672,
+   "skill": -0.674,
    "rounds": 128,
    "rank": 46
   },
   {
    "name": "Cameron Tringale",
-   "skill": -0.74,
+   "skill": -0.742,
    "rounds": 128,
    "rank": 47
   },
@@ -293,7 +293,7 @@
   },
   {
    "name": "Kalle Samooja",
-   "skill": -0.878,
+   "skill": -0.876,
    "rounds": 40,
    "rank": 49
   },
@@ -305,67 +305,67 @@
   },
   {
    "name": "Ben Schmidt",
-   "skill": -0.91,
+   "skill": -0.908,
    "rounds": 8,
    "rank": 51
   },
   {
    "name": "Matthew Wolff",
-   "skill": -0.918,
+   "skill": -0.919,
    "rounds": 118,
    "rank": 52
   },
   {
    "name": "Yosuke Asaji",
-   "skill": -0.947,
+   "skill": -0.949,
    "rounds": 48,
    "rank": 53
   },
   {
    "name": "John Catlin",
-   "skill": -0.961,
+   "skill": -0.958,
    "rounds": 26,
    "rank": 54
   },
   {
    "name": "Kieran Vincent",
-   "skill": -0.971,
+   "skill": -0.967,
    "rounds": 40,
    "rank": 55
   },
   {
    "name": "Matt Jones",
-   "skill": -0.996,
+   "skill": -0.995,
    "rounds": 80,
    "rank": 56
   },
   {
    "name": "Pat Perez",
-   "skill": -1.034,
+   "skill": -1.03,
    "rounds": 40,
    "rank": 57
   },
   {
    "name": "Kevin Na",
-   "skill": -1.039,
+   "skill": -1.038,
    "rounds": 79,
    "rank": 58
   },
   {
    "name": "Anthony Kim",
-   "skill": -1.067,
+   "skill": -1.068,
    "rounds": 120,
    "rank": 59
   },
   {
    "name": "Wade Ormsby",
-   "skill": -1.082,
+   "skill": -1.08,
    "rounds": 18,
    "rank": 60
   },
   {
    "name": "Danny Lee",
-   "skill": -1.11,
+   "skill": -1.111,
    "rounds": 126,
    "rank": 61
   },
@@ -377,25 +377,25 @@
   },
   {
    "name": "Andy Ogletree",
-   "skill": -1.112,
+   "skill": -1.111,
    "rounds": 80,
    "rank": 63
   },
   {
    "name": "Martin Kaymer",
-   "skill": -1.162,
+   "skill": -1.163,
    "rounds": 124,
    "rank": 64
   },
   {
    "name": "Jason Kokrak",
-   "skill": -1.208,
+   "skill": -1.209,
    "rounds": 128,
    "rank": 65
   },
   {
    "name": "Luis Masaveu",
-   "skill": -1.218,
+   "skill": -1.219,
    "rounds": 75,
    "rank": 66
   },
@@ -413,25 +413,25 @@
   },
   {
    "name": "Chieh-Po Lee",
-   "skill": -1.324,
+   "skill": -1.321,
    "rounds": 39,
    "rank": 69
   },
   {
    "name": "Ben Campbell",
-   "skill": -1.341,
+   "skill": -1.342,
    "rounds": 81,
    "rank": 70
   },
   {
    "name": "Doyeob Mun",
-   "skill": -1.344,
+   "skill": -1.343,
    "rounds": 20,
    "rank": 71
   },
   {
    "name": "Yubin Jang",
-   "skill": -1.422,
+   "skill": -1.418,
    "rounds": 39,
    "rank": 72
   },
@@ -443,13 +443,13 @@
   },
   {
    "name": "Mito Pereira",
-   "skill": -1.546,
+   "skill": -1.542,
    "rounds": 80,
    "rank": 74
   },
   {
    "name": "Ollie Schniederjans",
-   "skill": -1.561,
+   "skill": -1.555,
    "rounds": 17,
    "rank": 75
   },
