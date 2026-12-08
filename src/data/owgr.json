@@ -1,3005 +1,3005 @@
 {
- "fetchedAt": "2026-12-01T00:57:36.436Z",
+ "fetchedAt": "2026-12-08T01:13:32.617Z",
  "players": [
   {
    "rank": 1,
    "name": "Scottie Scheffler",
    "country": "USA",
-   "pointsAverage": 14.9482
+   "pointsAverage": 15.5324
   },
   {
    "rank": 2,
    "name": "Rory McIlroy",
    "country": "NIR",
-   "pointsAverage": 7.8247
+   "pointsAverage": 7.4983
   },
   {
    "rank": 3,
-   "name": "Matt Fitzpatrick",
-   "country": "ENG",
-   "pointsAverage": 6.5344
+   "name": "Cameron Young",
+   "country": "USA",
+   "pointsAverage": 6.7268
   },
   {
    "rank": 4,
-   "name": "Cameron Young",
-   "country": "USA",
-   "pointsAverage": 6.4236
+   "name": "Matt Fitzpatrick",
+   "country": "ENG",
+   "pointsAverage": 6.4234
   },
   {
    "rank": 5,
    "name": "Wyndham Clark",
    "country": "USA",
-   "pointsAverage": 5.6978
+   "pointsAverage": 5.6925
   },
   {
    "rank": 6,
    "name": "Jon Rahm",
    "country": "ESP",
-   "pointsAverage": 4.848
+   "pointsAverage": 4.7847
   },
   {
    "rank": 7,
-   "name": "Chris Gotterup",
+   "name": "Xander Schauffele",
    "country": "USA",
-   "pointsAverage": 4.6963
+   "pointsAverage": 4.7814
   },
   {
    "rank": 8,
-   "name": "Xander Schauffele",
+   "name": "Sam Burns",
    "country": "USA",
-   "pointsAverage": 4.6127
+   "pointsAverage": 4.7124
   },
   {
    "rank": 9,
-   "name": "Tommy Fleetwood",
-   "country": "ENG",
-   "pointsAverage": 4.6014
+   "name": "Chris Gotterup",
+   "country": "USA",
+   "pointsAverage": 4.5717
   },
   {
    "rank": 10,
-   "name": "Sam Burns",
-   "country": "USA",
-   "pointsAverage": 4.581
+   "name": "Tommy Fleetwood",
+   "country": "ENG",
+   "pointsAverage": 4.5123
   },
   {
    "rank": 11,
    "name": "J.J. Spaun",
    "country": "USA",
-   "pointsAverage": 4.4867
+   "pointsAverage": 4.4256
   },
   {
    "rank": 12,
    "name": "Russell Henley",
    "country": "USA",
-   "pointsAverage": 4.4781
+   "pointsAverage": 4.3765
   },
   {
    "rank": 13,
-   "name": "Collin Morikawa",
-   "country": "USA",
-   "pointsAverage": 4.2603
+   "name": "Si Woo Kim",
+   "country": "KOR",
+   "pointsAverage": 4.2825
   },
   {
    "rank": 14,
-   "name": "Viktor Hovland",
-   "country": "NOR",
-   "pointsAverage": 4.1938
+   "name": "Collin Morikawa",
+   "country": "USA",
+   "pointsAverage": 4.1734
   },
   {
    "rank": 15,
-   "name": "Si Woo Kim",
-   "country": "KOR",
-   "pointsAverage": 4.166
+   "name": "Viktor Hovland",
+   "country": "NOR",
+   "pointsAverage": 4.1159
   },
   {
    "rank": 16,
    "name": "Tyrrell Hatton",
    "country": "ENG",
-   "pointsAverage": 4.0937
+   "pointsAverage": 4.0326
   },
   {
    "rank": 17,
    "name": "Jacob Bridgeman",
    "country": "USA",
-   "pointsAverage": 3.8845
+   "pointsAverage": 3.92
   },
   {
    "rank": 18,
-   "name": "Michael Brennan",
-   "country": "USA",
-   "pointsAverage": 3.7177
+   "name": "Justin Rose",
+   "country": "ENG",
+   "pointsAverage": 3.8684
   },
   {
    "rank": 19,
-   "name": "Justin Rose",
+   "name": "Aaron Rai",
    "country": "ENG",
-   "pointsAverage": 3.716
+   "pointsAverage": 3.7128
   },
   {
    "rank": 20,
-   "name": "Aaron Rai",
-   "country": "ENG",
-   "pointsAverage": 3.6963
+   "name": "Michael Brennan",
+   "country": "USA",
+   "pointsAverage": 3.6854
   },
   {
    "rank": 21,
    "name": "Ludvig Aberg",
    "country": "SWE",
-   "pointsAverage": 3.6221
+   "pointsAverage": 3.626
   },
   {
    "rank": 22,
    "name": "Robert MacIntyre",
    "country": "SCO",
-   "pointsAverage": 3.5871
+   "pointsAverage": 3.5131
   },
   {
    "rank": 23,
-   "name": "Ryan Fox",
-   "country": "NZL",
-   "pointsAverage": 3.4545
+   "name": "Ryan Gerard",
+   "country": "USA",
+   "pointsAverage": 3.4414
   },
   {
    "rank": 24,
-   "name": "Ryan Gerard",
-   "country": "USA",
-   "pointsAverage": 3.4184
+   "name": "Ryan Fox",
+   "country": "NZL",
+   "pointsAverage": 3.3765
   },
   {
    "rank": 25,
-   "name": "Alex Noren",
-   "country": "SWE",
-   "pointsAverage": 3.3871
+   "name": "Joaquin Niemann",
+   "country": "CHL",
+   "pointsAverage": 3.3357
   },
   {
    "rank": 26,
-   "name": "Ben Griffin",
-   "country": "USA",
-   "pointsAverage": 3.1626
+   "name": "Alex Noren",
+   "country": "SWE",
+   "pointsAverage": 3.3058
   },
   {
    "rank": 27,
    "name": "Min Woo Lee",
    "country": "AUS",
-   "pointsAverage": 3.1235
+   "pointsAverage": 3.1838
   },
   {
    "rank": 28,
-   "name": "Tom Kim",
-   "country": "KOR",
-   "pointsAverage": 3.1065
+   "name": "Ben Griffin",
+   "country": "USA",
+   "pointsAverage": 3.1273
   },
   {
    "rank": 29,
-   "name": "Hideki Matsuyama",
-   "country": "JPN",
-   "pointsAverage": 3.0794
+   "name": "Tom Kim",
+   "country": "KOR",
+   "pointsAverage": 3.1199
   },
   {
    "rank": 30,
    "name": "Patrick Cantlay",
    "country": "USA",
-   "pointsAverage": 3.0514
+   "pointsAverage": 3.0659
   },
   {
    "rank": 31,
-   "name": "Kristoffer Reitan",
-   "country": "NOR",
-   "pointsAverage": 2.9885
+   "name": "Hideki Matsuyama",
+   "country": "JPN",
+   "pointsAverage": 3.018
   },
   {
    "rank": 32,
-   "name": "Patrick Reed",
-   "country": "USA",
-   "pointsAverage": 2.9227
+   "name": "Kristoffer Reitan",
+   "country": "NOR",
+   "pointsAverage": 3.0106
   },
   {
    "rank": 33,
-   "name": "Justin Thomas",
+   "name": "Patrick Reed",
    "country": "USA",
-   "pointsAverage": 2.8441
+   "pointsAverage": 2.943
   },
   {
    "rank": 34,
    "name": "Eugenio Chacarra",
    "country": "ESP",
-   "pointsAverage": 2.8273
+   "pointsAverage": 2.8052
   },
   {
    "rank": 35,
    "name": "Michael Thorbjornsen",
    "country": "USA",
-   "pointsAverage": 2.8044
+   "pointsAverage": 2.7654
   },
   {
    "rank": 36,
-   "name": "Joaquin Niemann",
-   "country": "CHL",
-   "pointsAverage": 2.7276
+   "name": "Justin Thomas",
+   "country": "USA",
+   "pointsAverage": 2.7597
   },
   {
    "rank": 37,
    "name": "Akshay Bhatia",
    "country": "USA",
-   "pointsAverage": 2.6751
+   "pointsAverage": 2.6668
   },
   {
    "rank": 38,
    "name": "J.T. Poston",
    "country": "USA",
-   "pointsAverage": 2.6564
+   "pointsAverage": 2.6128
   },
   {
    "rank": 39,
-   "name": "Marco Penge",
-   "country": "ENG",
-   "pointsAverage": 2.654
+   "name": "Bryson DeChambeau",
+   "country": "USA",
+   "pointsAverage": 2.5848
   },
   {
    "rank": 40,
-   "name": "Bryson DeChambeau",
-   "country": "USA",
-   "pointsAverage": 2.5402
+   "name": "Marco Penge",
+   "country": "ENG",
+   "pointsAverage": 2.5759
   },
   {
    "rank": 41,
-   "name": "Adam Scott",
-   "country": "AUS",
-   "pointsAverage": 2.479
+   "name": "Gary Woodland",
+   "country": "USA",
+   "pointsAverage": 2.4311
   },
   {
    "rank": 42,
-   "name": "Gary Woodland",
-   "country": "USA",
-   "pointsAverage": 2.4748
+   "name": "Shane Lowry",
+   "country": "IRL",
+   "pointsAverage": 2.42
   },
   {
    "rank": 43,
-   "name": "Shane Lowry",
-   "country": "IRL",
-   "pointsAverage": 2.4665
+   "name": "Sepp Straka",
+   "country": "AUT",
+   "pointsAverage": 2.419
   },
   {
    "rank": 44,
-   "name": "Kurt Kitayama",
-   "country": "USA",
-   "pointsAverage": 2.4213
+   "name": "Adam Scott",
+   "country": "AUS",
+   "pointsAverage": 2.3965
   },
   {
    "rank": 45,
-   "name": "Sepp Straka",
-   "country": "AUT",
-   "pointsAverage": 2.4142
+   "name": "Kurt Kitayama",
+   "country": "USA",
+   "pointsAverage": 2.3749
   },
   {
    "rank": 46,
    "name": "Nicolai Hojgaard",
    "country": "DNK",
-   "pointsAverage": 2.3895
+   "pointsAverage": 2.3748
   },
   {
    "rank": 47,
    "name": "Harris English",
    "country": "USA",
-   "pointsAverage": 2.3299
+   "pointsAverage": 2.2638
   },
   {
    "rank": 48,
    "name": "Bud Cauley",
    "country": "USA",
-   "pointsAverage": 2.2475
+   "pointsAverage": 2.2048
   },
   {
    "rank": 49,
    "name": "Alex Smalley",
    "country": "USA",
-   "pointsAverage": 2.1974
-  },
-  {
-   "rank": 50,
-   "name": "Austin Smotherman",
-   "country": "USA",
    "pointsAverage": 2.1602
   },
   {
+   "rank": 50,
+   "name": "David Puig",
+   "country": "ESP",
+   "pointsAverage": 2.1496
+  },
+  {
    "rank": 51,
-   "name": "Rickie Fowler",
+   "name": "Austin Smotherman",
    "country": "USA",
-   "pointsAverage": 2.157
+   "pointsAverage": 2.1378
   },
   {
    "rank": 52,
-   "name": "Jackson Koivun",
+   "name": "Rickie Fowler",
    "country": "USA",
-   "pointsAverage": 2.1025
+   "pointsAverage": 2.1323
   },
   {
    "rank": 53,
-   "name": "Maverick McNealy",
+   "name": "Jackson Koivun",
    "country": "USA",
-   "pointsAverage": 2.0731
+   "pointsAverage": 2.0776
   },
   {
    "rank": 54,
    "name": "Benjamin James",
    "country": "USA",
-   "pointsAverage": 2.0675
+   "pointsAverage": 2.0574
   },
   {
    "rank": 55,
    "name": "Lucas Herbert",
    "country": "AUS",
-   "pointsAverage": 2.0371
+   "pointsAverage": 2.0495
   },
   {
    "rank": 56,
-   "name": "Blades Brown",
+   "name": "Maverick McNealy",
    "country": "USA",
-   "pointsAverage": 2.012
+   "pointsAverage": 2.0208
   },
   {
    "rank": 57,
-   "name": "Jake Knapp",
+   "name": "Blades Brown",
    "country": "USA",
-   "pointsAverage": 1.9943
+   "pointsAverage": 1.9968
   },
   {
    "rank": 58,
-   "name": "Keith Mitchell",
-   "country": "USA",
-   "pointsAverage": 1.9539
+   "name": "Casey Jarvis",
+   "country": "ZAF",
+   "pointsAverage": 1.9891
   },
   {
    "rank": 59,
-   "name": "Casey Jarvis",
-   "country": "ZAF",
-   "pointsAverage": 1.943
+   "name": "Jake Knapp",
+   "country": "USA",
+   "pointsAverage": 1.953
   },
   {
    "rank": 60,
-   "name": "Matt Wallace",
-   "country": "ENG",
-   "pointsAverage": 1.9312
+   "name": "Keith Mitchell",
+   "country": "USA",
+   "pointsAverage": 1.9267
   },
   {
    "rank": 61,
-   "name": "Jordan Smith",
+   "name": "Matt Wallace",
    "country": "ENG",
-   "pointsAverage": 1.8417
+   "pointsAverage": 1.9139
   },
   {
    "rank": 62,
-   "name": "Alex Fitzpatrick",
-   "country": "ENG",
-   "pointsAverage": 1.8402
+   "name": "Keegan Bradley",
+   "country": "USA",
+   "pointsAverage": 1.8518
   },
   {
    "rank": 63,
-   "name": "Keegan Bradley",
-   "country": "USA",
-   "pointsAverage": 1.8283
+   "name": "Jordan Smith",
+   "country": "ENG",
+   "pointsAverage": 1.818
   },
   {
    "rank": 64,
-   "name": "Michael Kim",
-   "country": "USA",
-   "pointsAverage": 1.8282
+   "name": "Alex Fitzpatrick",
+   "country": "ENG",
+   "pointsAverage": 1.8152
   },
   {
    "rank": 65,
-   "name": "Sungjae Im",
-   "country": "KOR",
-   "pointsAverage": 1.8091
+   "name": "Michael Kim",
+   "country": "USA",
+   "pointsAverage": 1.8018
   },
   {
    "rank": 66,
-   "name": "Andrew Novak",
-   "country": "USA",
-   "pointsAverage": 1.8011
+   "name": "Sungjae Im",
+   "country": "KOR",
+   "pointsAverage": 1.7802
   },
   {
    "rank": 67,
-   "name": "Ben Kohles",
-   "country": "USA",
-   "pointsAverage": 1.724
+   "name": "Ryo Hisatsune",
+   "country": "JPN",
+   "pointsAverage": 1.7724
   },
   {
    "rank": 68,
-   "name": "Steven Fisk",
+   "name": "Andrew Novak",
    "country": "USA",
-   "pointsAverage": 1.698
+   "pointsAverage": 1.7695
   },
   {
    "rank": 69,
-   "name": "Harry Hall",
-   "country": "ENG",
-   "pointsAverage": 1.6773
+   "name": "Ben Kohles",
+   "country": "USA",
+   "pointsAverage": 1.7081
   },
   {
    "rank": 70,
-   "name": "Corey Conners",
-   "country": "CAN",
-   "pointsAverage": 1.6681
+   "name": "Steven Fisk",
+   "country": "USA",
+   "pointsAverage": 1.6757
   },
   {
    "rank": 71,
-   "name": "Pierceson Coody",
-   "country": "USA",
-   "pointsAverage": 1.6595
+   "name": "Harry Hall",
+   "country": "ENG",
+   "pointsAverage": 1.6481
   },
   {
    "rank": 72,
-   "name": "Jordan Spieth",
+   "name": "Pierceson Coody",
    "country": "USA",
-   "pointsAverage": 1.6393
+   "pointsAverage": 1.6326
   },
   {
    "rank": 73,
-   "name": "John Keefer",
-   "country": "USA",
-   "pointsAverage": 1.6197
+   "name": "Corey Conners",
+   "country": "CAN",
+   "pointsAverage": 1.6274
   },
   {
    "rank": 74,
-   "name": "Daniel Berger",
+   "name": "Jordan Spieth",
    "country": "USA",
-   "pointsAverage": 1.6163
+   "pointsAverage": 1.6028
   },
   {
    "rank": 75,
-   "name": "Brian Harman",
-   "country": "USA",
-   "pointsAverage": 1.6158
+   "name": "Daniel Hillier",
+   "country": "NZL",
+   "pointsAverage": 1.593
   },
   {
    "rank": 76,
-   "name": "Daniel Hillier",
-   "country": "NZL",
-   "pointsAverage": 1.5958
+   "name": "John Keefer",
+   "country": "USA",
+   "pointsAverage": 1.5921
   },
   {
    "rank": 77,
-   "name": "David Puig",
-   "country": "ESP",
-   "pointsAverage": 1.5849
+   "name": "Brian Harman",
+   "country": "USA",
+   "pointsAverage": 1.5903
   },
   {
    "rank": 78,
-   "name": "Rasmus Hojgaard",
-   "country": "DNK",
-   "pointsAverage": 1.5802
+   "name": "Daniel Berger",
+   "country": "USA",
+   "pointsAverage": 1.5728
   },
   {
    "rank": 79,
-   "name": "Max Greyserman",
-   "country": "USA",
-   "pointsAverage": 1.5762
+   "name": "Rasmus Hojgaard",
+   "country": "DNK",
+   "pointsAverage": 1.5532
   },
   {
    "rank": 80,
-   "name": "Nicolas Echavarria",
-   "country": "COL",
-   "pointsAverage": 1.572
+   "name": "Max Greyserman",
+   "country": "USA",
+   "pointsAverage": 1.5522
   },
   {
    "rank": 81,
-   "name": "Rasmus Neergaard-Petersen",
-   "country": "DNK",
-   "pointsAverage": 1.5492
+   "name": "Nicolas Echavarria",
+   "country": "COL",
+   "pointsAverage": 1.5386
   },
   {
    "rank": 82,
-   "name": "Ryo Hisatsune",
-   "country": "JPN",
-   "pointsAverage": 1.5489
+   "name": "Sami Valimaki",
+   "country": "FIN",
+   "pointsAverage": 1.5131
   },
   {
    "rank": 83,
-   "name": "Sami Valimaki",
-   "country": "FIN",
-   "pointsAverage": 1.511
+   "name": "Max Homa",
+   "country": "USA",
+   "pointsAverage": 1.5033
   },
   {
    "rank": 84,
-   "name": "Max Homa",
-   "country": "USA",
-   "pointsAverage": 1.4958
+   "name": "Rasmus Neergaard-Petersen",
+   "country": "DNK",
+   "pointsAverage": 1.4924
   },
   {
    "rank": 85,
    "name": "Ross Steelman",
    "country": "USA",
-   "pointsAverage": 1.4931
+   "pointsAverage": 1.4917
   },
   {
    "rank": 86,
    "name": "Jacob Skov Olesen",
    "country": "DNK",
-   "pointsAverage": 1.4784
+   "pointsAverage": 1.4587
   },
   {
    "rank": 87,
    "name": "Samuel Stevens",
    "country": "USA",
-   "pointsAverage": 1.4683
+   "pointsAverage": 1.4379
   },
   {
    "rank": 88,
    "name": "Doug Ghim",
    "country": "USA",
-   "pointsAverage": 1.4466
+   "pointsAverage": 1.4316
   },
   {
    "rank": 89,
    "name": "Ricky Castillo",
    "country": "USA",
-   "pointsAverage": 1.4266
+   "pointsAverage": 1.4054
   },
   {
    "rank": 90,
    "name": "Eric Cole",
    "country": "USA",
-   "pointsAverage": 1.4167
+   "pointsAverage": 1.3926
   },
   {
    "rank": 91,
    "name": "Matt McCarty",
    "country": "USA",
-   "pointsAverage": 1.4053
+   "pointsAverage": 1.3772
   },
   {
    "rank": 92,
    "name": "Sandy Scott",
    "country": "SCO",
-   "pointsAverage": 1.3806
+   "pointsAverage": 1.3666
   },
   {
    "rank": 93,
-   "name": "Jason Day",
-   "country": "AUS",
-   "pointsAverage": 1.3518
+   "name": "Oliver Lindell",
+   "country": "FIN",
+   "pointsAverage": 1.3209
   },
   {
    "rank": 94,
-   "name": "Oliver Lindell",
-   "country": "FIN",
-   "pointsAverage": 1.3318
+   "name": "Jason Day",
+   "country": "AUS",
+   "pointsAverage": 1.3153
   },
   {
    "rank": 95,
-   "name": "Chad Ramey",
-   "country": "USA",
-   "pointsAverage": 1.3216
+   "name": "Adrian Meronk",
+   "country": "POL",
+   "pointsAverage": 1.3142
   },
   {
    "rank": 96,
-   "name": "Adrian Meronk",
-   "country": "POL",
-   "pointsAverage": 1.3169
+   "name": "Chad Ramey",
+   "country": "USA",
+   "pointsAverage": 1.3087
   },
   {
    "rank": 97,
    "name": "Haotong Li",
    "country": "CHN",
-   "pointsAverage": 1.3091
+   "pointsAverage": 1.2913
   },
   {
    "rank": 98,
-   "name": "Jayden Schaper",
-   "country": "ZAF",
-   "pointsAverage": 1.287
-  },
-  {
-   "rank": 99,
-   "name": "Beau Hossler",
-   "country": "USA",
-   "pointsAverage": 1.2829
-  },
-  {
-   "rank": 100,
-   "name": "Thomas Detry",
-   "country": "BEL",
-   "pointsAverage": 1.2764
-  },
-  {
-   "rank": 101,
    "name": "Sahith Theegala",
-   "country": "USA",
-   "pointsAverage": 1.2733
-  },
-  {
-   "rank": 102,
-   "name": "McClure Meissner",
    "country": "USA",
    "pointsAverage": 1.2637
   },
   {
+   "rank": 99,
+   "name": "Jayden Schaper",
+   "country": "ZAF",
+   "pointsAverage": 1.2631
+  },
+  {
+   "rank": 100,
+   "name": "Beau Hossler",
+   "country": "USA",
+   "pointsAverage": 1.2613
+  },
+  {
+   "rank": 101,
+   "name": "Tom McKibbin",
+   "country": "NIR",
+   "pointsAverage": 1.2566
+  },
+  {
+   "rank": 102,
+   "name": "Thomas Detry",
+   "country": "BEL",
+   "pointsAverage": 1.2466
+  },
+  {
    "rank": 103,
-   "name": "Keita Nakajima",
-   "country": "JPN",
-   "pointsAverage": 1.25
+   "name": "McClure Meissner",
+   "country": "USA",
+   "pointsAverage": 1.241
   },
   {
    "rank": 104,
-   "name": "Tom McKibbin",
-   "country": "NIR",
-   "pointsAverage": 1.2436
+   "name": "Keita Nakajima",
+   "country": "JPN",
+   "pointsAverage": 1.2263
   },
   {
    "rank": 105,
-   "name": "Brooks Koepka",
-   "country": "USA",
-   "pointsAverage": 1.2407
+   "name": "Hennie Du Plessis",
+   "country": "ZAF",
+   "pointsAverage": 1.2254
   },
   {
    "rank": 106,
-   "name": "Nick Taylor",
-   "country": "CAN",
-   "pointsAverage": 1.2257
+   "name": "Brooks Koepka",
+   "country": "USA",
+   "pointsAverage": 1.2244
   },
   {
    "rank": 107,
    "name": "Denny McCarthy",
    "country": "USA",
-   "pointsAverage": 1.2238
+   "pointsAverage": 1.1989
   },
   {
    "rank": 108,
-   "name": "Christiaan Bezuidenhout",
-   "country": "ZAF",
-   "pointsAverage": 1.1943
+   "name": "Chun-an Yu",
+   "country": "TWN",
+   "pointsAverage": 1.1905
   },
   {
    "rank": 109,
-   "name": "Trace Crowe(Oct1996)",
-   "country": "USA",
-   "pointsAverage": 1.1903
+   "name": "Nick Taylor",
+   "country": "CAN",
+   "pointsAverage": 1.1893
   },
   {
    "rank": 110,
-   "name": "Chun-an Yu",
-   "country": "TWN",
-   "pointsAverage": 1.1773
+   "name": "Trace Crowe(Oct1996)",
+   "country": "USA",
+   "pointsAverage": 1.178
   },
   {
    "rank": 111,
-   "name": "Matti Schmid",
-   "country": "DEU",
-   "pointsAverage": 1.17
+   "name": "Angel Ayora",
+   "country": "ESP",
+   "pointsAverage": 1.1549
   },
   {
    "rank": 112,
-   "name": "Angel Ayora",
-   "country": "ESP",
-   "pointsAverage": 1.1687
+   "name": "Christiaan Bezuidenhout",
+   "country": "ZAF",
+   "pointsAverage": 1.153
   },
   {
    "rank": 113,
-   "name": "Victor Perez",
-   "country": "FRA",
-   "pointsAverage": 1.1678
+   "name": "Andy Sullivan",
+   "country": "ENG",
+   "pointsAverage": 1.1483
   },
   {
    "rank": 114,
-   "name": "Chris Kirk",
-   "country": "USA",
-   "pointsAverage": 1.1536
+   "name": "Matti Schmid",
+   "country": "DEU",
+   "pointsAverage": 1.1443
   },
   {
    "rank": 115,
-   "name": "Thriston Lawrence",
-   "country": "ZAF",
-   "pointsAverage": 1.1522
+   "name": "John Parry",
+   "country": "ENG",
+   "pointsAverage": 1.1347
   },
   {
    "rank": 116,
-   "name": "Richard Hoey",
-   "country": "PHL",
-   "pointsAverage": 1.1479
+   "name": "Thriston Lawrence",
+   "country": "ZAF",
+   "pointsAverage": 1.1321
   },
   {
    "rank": 117,
-   "name": "Hennie Du Plessis",
-   "country": "ZAF",
-   "pointsAverage": 1.1441
+   "name": "Chris Kirk",
+   "country": "USA",
+   "pointsAverage": 1.1313
   },
   {
    "rank": 118,
-   "name": "John Parry",
-   "country": "ENG",
-   "pointsAverage": 1.1437
+   "name": "Victor Perez",
+   "country": "FRA",
+   "pointsAverage": 1.1279
   },
   {
    "rank": 119,
-   "name": "Emiliano Grillo",
-   "country": "ARG",
-   "pointsAverage": 1.1427
+   "name": "Nacho Elvira",
+   "country": "ESP",
+   "pointsAverage": 1.1273
   },
   {
    "rank": 120,
-   "name": "Nacho Elvira",
-   "country": "ESP",
-   "pointsAverage": 1.136
+   "name": "Richard Hoey",
+   "country": "PHL",
+   "pointsAverage": 1.1268
   },
   {
    "rank": 121,
-   "name": "Andy Sullivan",
-   "country": "ENG",
-   "pointsAverage": 1.1269
+   "name": "Sudarshan Yellamaraju",
+   "country": "CAN",
+   "pointsAverage": 1.1218
   },
   {
    "rank": 122,
-   "name": "Alvaro Ortiz Becerra",
-   "country": "MEX",
-   "pointsAverage": 1.1211
+   "name": "Emiliano Grillo",
+   "country": "ARG",
+   "pointsAverage": 1.1207
   },
   {
    "rank": 123,
-   "name": "Sudarshan Yellamaraju",
-   "country": "CAN",
-   "pointsAverage": 1.1185
+   "name": "Joe Dean",
+   "country": "ENG",
+   "pointsAverage": 1.1202
   },
   {
    "rank": 124,
-   "name": "Jackson Suber",
-   "country": "USA",
-   "pointsAverage": 1.1182
+   "name": "Alvaro Ortiz Becerra",
+   "country": "MEX",
+   "pointsAverage": 1.1115
   },
   {
    "rank": 125,
-   "name": "Stephan Jaeger",
-   "country": "DEU",
-   "pointsAverage": 1.1146
+   "name": "Jackson Suber",
+   "country": "USA",
+   "pointsAverage": 1.1
   },
   {
    "rank": 126,
-   "name": "Joe Dean",
-   "country": "ENG",
-   "pointsAverage": 1.11
+   "name": "Bernd Wiesberger",
+   "country": "AUT",
+   "pointsAverage": 1.0922
   },
   {
    "rank": 127,
-   "name": "Andrew Putnam",
-   "country": "USA",
-   "pointsAverage": 1.0885
+   "name": "Stephan Jaeger",
+   "country": "DEU",
+   "pointsAverage": 1.0921
   },
   {
    "rank": 128,
-   "name": "Doc Redman",
+   "name": "Andrew Putnam",
    "country": "USA",
-   "pointsAverage": 1.0772
+   "pointsAverage": 1.068
   },
   {
    "rank": 129,
-   "name": "Bernd Wiesberger",
-   "country": "AUT",
-   "pointsAverage": 1.076
+   "name": "Doc Redman",
+   "country": "USA",
+   "pointsAverage": 1.0612
   },
   {
    "rank": 130,
-   "name": "Kevin Roy",
-   "country": "USA",
-   "pointsAverage": 1.0726
+   "name": "Kota Kaneko",
+   "country": "JPN",
+   "pointsAverage": 1.0567
   },
   {
    "rank": 131,
-   "name": "Kota Kaneko",
-   "country": "JPN",
-   "pointsAverage": 1.0693
+   "name": "Kevin Roy",
+   "country": "USA",
+   "pointsAverage": 1.0542
   },
   {
    "rank": 132,
-   "name": "Aldrich Potgieter",
-   "country": "ZAF",
-   "pointsAverage": 1.0582
+   "name": "Daniel Brown(Oct1994)",
+   "country": "ENG",
+   "pointsAverage": 1.0448
   },
   {
    "rank": 133,
-   "name": "Daniel Brown(Oct1994)",
-   "country": "ENG",
-   "pointsAverage": 1.0441
+   "name": "Aldrich Potgieter",
+   "country": "ZAF",
+   "pointsAverage": 1.0297
   },
   {
    "rank": 134,
    "name": "Shaun Norris",
    "country": "ZAF",
-   "pointsAverage": 1.0438
+   "pointsAverage": 1.0294
   },
   {
    "rank": 135,
    "name": "Zac Blair",
    "country": "USA",
-   "pointsAverage": 1.0422
+   "pointsAverage": 1.0287
   },
   {
    "rank": 136,
    "name": "Max McGreevy",
    "country": "USA",
-   "pointsAverage": 1.0355
+   "pointsAverage": 1.0192
   },
   {
    "rank": 137,
-   "name": "Kristoffer Ventura",
-   "country": "NOR",
-   "pointsAverage": 1.025
+   "name": "Joost Luiten",
+   "country": "NLD",
+   "pointsAverage": 1.0145
   },
   {
    "rank": 138,
-   "name": "Taylor Pendrith",
-   "country": "CAN",
-   "pointsAverage": 1.0225
+   "name": "Kristoffer Ventura",
+   "country": "NOR",
+   "pointsAverage": 1.0122
   },
   {
    "rank": 139,
-   "name": "Patrick Rodgers",
-   "country": "USA",
-   "pointsAverage": 1.0051
+   "name": "Taylor Pendrith",
+   "country": "CAN",
+   "pointsAverage": 0.9976
   },
   {
    "rank": 140,
-   "name": "Brandt Snedeker",
+   "name": "Patrick Rodgers",
    "country": "USA",
-   "pointsAverage": 0.999
+   "pointsAverage": 0.9973
   },
   {
    "rank": 141,
    "name": "Tommy Morrison",
    "country": "USA",
-   "pointsAverage": 0.9938
+   "pointsAverage": 0.9949
   },
   {
    "rank": 142,
-   "name": "JC Ritchie",
-   "country": "ZAF",
-   "pointsAverage": 0.9935
+   "name": "Grant Forrest",
+   "country": "SCO",
+   "pointsAverage": 0.9883
   },
   {
    "rank": 143,
-   "name": "Zachary Bauchou",
+   "name": "Brandt Snedeker",
    "country": "USA",
-   "pointsAverage": 0.9927
+   "pointsAverage": 0.9811
   },
   {
    "rank": 144,
-   "name": "Seamus Power",
-   "country": "IRL",
-   "pointsAverage": 0.9867
+   "name": "JC Ritchie",
+   "country": "ZAF",
+   "pointsAverage": 0.9783
   },
   {
    "rank": 145,
-   "name": "Grant Forrest",
-   "country": "SCO",
-   "pointsAverage": 0.9861
+   "name": "Zachary Bauchou",
+   "country": "USA",
+   "pointsAverage": 0.9782
   },
   {
    "rank": 146,
-   "name": "Jose Luis Ballester",
+   "name": "Angel Hidalgo Portillo",
    "country": "ESP",
-   "pointsAverage": 0.9769
+   "pointsAverage": 0.9748
   },
   {
    "rank": 147,
-   "name": "Chandler Phillips",
-   "country": "USA",
-   "pointsAverage": 0.9752
+   "name": "Seamus Power",
+   "country": "IRL",
+   "pointsAverage": 0.9741
   },
   {
    "rank": 148,
-   "name": "Mikael Lindberg",
-   "country": "SWE",
-   "pointsAverage": 0.9749
+   "name": "Jose Luis Ballester",
+   "country": "ESP",
+   "pointsAverage": 0.9622
   },
   {
    "rank": 149,
-   "name": "Sergio Garcia",
-   "country": "ESP",
-   "pointsAverage": 0.9671
+   "name": "Mikael Lindberg",
+   "country": "SWE",
+   "pointsAverage": 0.9606
   },
   {
    "rank": 150,
-   "name": "Davis Thompson",
+   "name": "Chandler Phillips",
    "country": "USA",
-   "pointsAverage": 0.9663
+   "pointsAverage": 0.959
   },
   {
    "rank": 151,
-   "name": "Davis Riley",
-   "country": "USA",
-   "pointsAverage": 0.9628
+   "name": "Sergio Garcia",
+   "country": "ESP",
+   "pointsAverage": 0.9538
   },
   {
    "rank": 152,
-   "name": "Angel Hidalgo Portillo",
-   "country": "ESP",
-   "pointsAverage": 0.9612
+   "name": "Davis Thompson",
+   "country": "USA",
+   "pointsAverage": 0.9469
   },
   {
    "rank": 153,
-   "name": "David Lipsky",
+   "name": "Davis Riley",
    "country": "USA",
-   "pointsAverage": 0.9529
+   "pointsAverage": 0.9404
   },
   {
    "rank": 154,
-   "name": "Jeff Winther",
-   "country": "DNK",
-   "pointsAverage": 0.9478
+   "name": "Scott Vincent",
+   "country": "ZWE",
+   "pointsAverage": 0.94
   },
   {
    "rank": 155,
-   "name": "Joakim Lagergren",
-   "country": "SWE",
-   "pointsAverage": 0.9475
+   "name": "David Lipsky",
+   "country": "USA",
+   "pointsAverage": 0.9358
   },
   {
    "rank": 156,
-   "name": "Chandler Blanchet",
-   "country": "USA",
-   "pointsAverage": 0.9435
+   "name": "Jeff Winther",
+   "country": "DNK",
+   "pointsAverage": 0.9302
   },
   {
    "rank": 157,
-   "name": "Lee Hodges",
-   "country": "USA",
-   "pointsAverage": 0.9424
+   "name": "Joakim Lagergren",
+   "country": "SWE",
+   "pointsAverage": 0.9292
   },
   {
    "rank": 158,
-   "name": "Garrick Higgo",
-   "country": "ZAF",
-   "pointsAverage": 0.9399
+   "name": "Chandler Blanchet",
+   "country": "USA",
+   "pointsAverage": 0.9257
   },
   {
    "rank": 159,
-   "name": "Scott Vincent",
-   "country": "ZWE",
-   "pointsAverage": 0.9348
+   "name": "Lee Hodges",
+   "country": "USA",
+   "pointsAverage": 0.9245
   },
   {
    "rank": 160,
-   "name": "Lucas Glover",
-   "country": "USA",
-   "pointsAverage": 0.9226
+   "name": "Garrick Higgo",
+   "country": "ZAF",
+   "pointsAverage": 0.916
   },
   {
    "rank": 161,
-   "name": "Neal Shipley",
+   "name": "Davis Bryant",
    "country": "USA",
-   "pointsAverage": 0.912
+   "pointsAverage": 0.898
   },
   {
    "rank": 162,
-   "name": "Yuto Katsuragawa",
-   "country": "JPN",
-   "pointsAverage": 0.8961
+   "name": "Neal Shipley",
+   "country": "USA",
+   "pointsAverage": 0.8979
   },
   {
    "rank": 163,
-   "name": "Cameron Smith",
-   "country": "AUS",
-   "pointsAverage": 0.8913
+   "name": "Yuto Katsuragawa",
+   "country": "JPN",
+   "pointsAverage": 0.8966
   },
   {
    "rank": 164,
-   "name": "Austin Hitt",
-   "country": "USA",
-   "pointsAverage": 0.8823
+   "name": "Yusaku Hosono",
+   "country": "JPN",
+   "pointsAverage": 0.8958
   },
   {
    "rank": 165,
-   "name": "Niklas Norgaard",
-   "country": "DNK",
-   "pointsAverage": 0.8791
+   "name": "Lucas Glover",
+   "country": "USA",
+   "pointsAverage": 0.8951
   },
   {
    "rank": 166,
-   "name": "Martin Couvra",
-   "country": "FRA",
-   "pointsAverage": 0.8785
+   "name": "Cameron Smith",
+   "country": "AUS",
+   "pointsAverage": 0.8871
   },
   {
    "rank": 167,
-   "name": "Francesco Laporta",
-   "country": "ITA",
-   "pointsAverage": 0.875
+   "name": "Austin Hitt",
+   "country": "USA",
+   "pointsAverage": 0.8731
   },
   {
    "rank": 168,
-   "name": "Mackenzie Hughes",
-   "country": "CAN",
-   "pointsAverage": 0.8705
+   "name": "Niklas Norgaard",
+   "country": "DNK",
+   "pointsAverage": 0.8729
   },
   {
    "rank": 169,
-   "name": "Tom Hoge",
-   "country": "USA",
-   "pointsAverage": 0.8664
+   "name": "Ewen Ferguson",
+   "country": "SCO",
+   "pointsAverage": 0.8715
   },
   {
    "rank": 170,
-   "name": "Calum Hill",
-   "country": "SCO",
-   "pointsAverage": 0.8651
+   "name": "Martin Couvra",
+   "country": "FRA",
+   "pointsAverage": 0.8672
   },
   {
    "rank": 171,
-   "name": "Alistair Docherty",
-   "country": "USA",
-   "pointsAverage": 0.862
+   "name": "Francesco Laporta",
+   "country": "ITA",
+   "pointsAverage": 0.8667
   },
   {
    "rank": 172,
-   "name": "Yusaku Hosono",
-   "country": "JPN",
-   "pointsAverage": 0.8584
+   "name": "Calum Hill",
+   "country": "SCO",
+   "pointsAverage": 0.8532
   },
   {
    "rank": 173,
-   "name": "David Ford",
-   "country": "USA",
-   "pointsAverage": 0.8515
+   "name": "Mackenzie Hughes",
+   "country": "CAN",
+   "pointsAverage": 0.8525
   },
   {
    "rank": 174,
-   "name": "Joost Luiten",
-   "country": "NLD",
-   "pointsAverage": 0.8513
+   "name": "Alistair Docherty",
+   "country": "USA",
+   "pointsAverage": 0.8493
   },
   {
    "rank": 175,
-   "name": "Ian Holt",
+   "name": "Tom Hoge",
    "country": "USA",
-   "pointsAverage": 0.8391
+   "pointsAverage": 0.8457
   },
   {
    "rank": 176,
-   "name": "Billy Horschel",
+   "name": "David Ford",
    "country": "USA",
-   "pointsAverage": 0.8274
+   "pointsAverage": 0.8451
   },
   {
    "rank": 177,
-   "name": "Mark Hubbard",
-   "country": "USA",
-   "pointsAverage": 0.8202
+   "name": "Elvis Smylie",
+   "country": "AUS",
+   "pointsAverage": 0.8281
   },
   {
    "rank": 178,
-   "name": "Erik van Rooyen",
-   "country": "ZAF",
-   "pointsAverage": 0.8126
+   "name": "Ian Holt",
+   "country": "USA",
+   "pointsAverage": 0.825
   },
   {
    "rank": 179,
-   "name": "Ewen Ferguson",
-   "country": "SCO",
-   "pointsAverage": 0.8101
+   "name": "Dan Bradbury",
+   "country": "ENG",
+   "pointsAverage": 0.818
   },
   {
    "rank": 180,
    "name": "Manuel Elvira",
    "country": "ESP",
-   "pointsAverage": 0.8087
+   "pointsAverage": 0.816
   },
   {
-   "rank": 180,
-   "name": "Taylor Moore",
+   "rank": 181,
+   "name": "Billy Horschel",
    "country": "USA",
-   "pointsAverage": 0.8087
+   "pointsAverage": 0.8116
   },
   {
    "rank": 182,
+   "name": "Mark Hubbard",
+   "country": "USA",
+   "pointsAverage": 0.804
+  },
+  {
+   "rank": 183,
    "name": "Laurie Canter",
    "country": "ENG",
-   "pointsAverage": 0.8063
-  },
-  {
-   "rank": 182,
-   "name": "William Mouw",
-   "country": "USA",
-   "pointsAverage": 0.8063
+   "pointsAverage": 0.8004
   },
   {
    "rank": 184,
-   "name": "Cole Sherwood",
-   "country": "USA",
-   "pointsAverage": 0.8027
+   "name": "Nicolai Von Dellingshausen",
+   "country": "DEU",
+   "pointsAverage": 0.7997
   },
   {
    "rank": 185,
-   "name": "Nicolai Von Dellingshausen",
-   "country": "DEU",
-   "pointsAverage": 0.8026
+   "name": "Erik van Rooyen",
+   "country": "ZAF",
+   "pointsAverage": 0.7971
   },
   {
    "rank": 186,
-   "name": "Adrien Saddier",
-   "country": "FRA",
-   "pointsAverage": 0.8023
-  },
-  {
-   "rank": 187,
-   "name": "Yuta Sugiura",
-   "country": "JPN",
-   "pointsAverage": 0.801
-  },
-  {
-   "rank": 188,
-   "name": "Dan Bradbury",
-   "country": "ENG",
-   "pointsAverage": 0.8001
-  },
-  {
-   "rank": 189,
-   "name": "Adrien Dumont de Chassart",
-   "country": "BEL",
-   "pointsAverage": 0.796
-  },
-  {
-   "rank": 190,
-   "name": "Marcus Armitage",
-   "country": "ENG",
+   "name": "Taylor Moore",
+   "country": "USA",
    "pointsAverage": 0.7923
   },
   {
+   "rank": 187,
+   "name": "Marcus Armitage",
+   "country": "ENG",
+   "pointsAverage": 0.7922
+  },
+  {
+   "rank": 188,
+   "name": "Cole Sherwood",
+   "country": "USA",
+   "pointsAverage": 0.79
+  },
+  {
+   "rank": 189,
+   "name": "Yuta Sugiura",
+   "country": "JPN",
+   "pointsAverage": 0.7898
+  },
+  {
+   "rank": 190,
+   "name": "William Mouw",
+   "country": "USA",
+   "pointsAverage": 0.789
+  },
+  {
    "rank": 191,
-   "name": "Michael Hollick",
-   "country": "ZAF",
-   "pointsAverage": 0.7916
+   "name": "Adrien Dumont de Chassart",
+   "country": "BEL",
+   "pointsAverage": 0.7828
   },
   {
    "rank": 192,
-   "name": "Davis Bryant",
-   "country": "USA",
-   "pointsAverage": 0.7798
+   "name": "Michael Hollick",
+   "country": "ZAF",
+   "pointsAverage": 0.7792
   },
   {
    "rank": 193,
-   "name": "Travis Smyth",
-   "country": "AUS",
-   "pointsAverage": 0.7742
+   "name": "Adrien Saddier",
+   "country": "FRA",
+   "pointsAverage": 0.7716
   },
   {
    "rank": 194,
-   "name": "Lars Van Der Vight",
-   "country": "NLD",
-   "pointsAverage": 0.7717
+   "name": "Travis Smyth",
+   "country": "AUS",
+   "pointsAverage": 0.7695
   },
   {
    "rank": 195,
-   "name": "Davis Lamb",
-   "country": "USA",
-   "pointsAverage": 0.7651
+   "name": "Frederic LaCroix",
+   "country": "FRA",
+   "pointsAverage": 0.7662
   },
   {
    "rank": 196,
-   "name": "Carson Young",
-   "country": "USA",
-   "pointsAverage": 0.7648
+   "name": "Matthew Jordan",
+   "country": "ENG",
+   "pointsAverage": 0.7541
   },
   {
    "rank": 197,
-   "name": "Marty Dou Zecheng",
-   "country": "CHN",
-   "pointsAverage": 0.7622
+   "name": "Carson Young",
+   "country": "USA",
+   "pointsAverage": 0.753
   },
   {
    "rank": 198,
-   "name": "Matthew Jordan",
-   "country": "ENG",
-   "pointsAverage": 0.7592
-  },
-  {
-   "rank": 199,
-   "name": "Christofer Blomstrand",
-   "country": "SWE",
-   "pointsAverage": 0.7561
-  },
-  {
-   "rank": 200,
-   "name": "Gregorio De Leo",
-   "country": "ITA",
-   "pointsAverage": 0.7555
-  },
-  {
-   "rank": 201,
-   "name": "Dylan Menante",
+   "name": "Davis Lamb",
    "country": "USA",
    "pointsAverage": 0.7522
   },
   {
+   "rank": 199,
+   "name": "Marty Dou Zecheng",
+   "country": "CHN",
+   "pointsAverage": 0.7502
+  },
+  {
+   "rank": 200,
+   "name": "Lars Van Der Vight",
+   "country": "NLD",
+   "pointsAverage": 0.7489
+  },
+  {
+   "rank": 201,
+   "name": "Christofer Blomstrand",
+   "country": "SWE",
+   "pointsAverage": 0.747
+  },
+  {
    "rank": 202,
-   "name": "Tony Finau",
-   "country": "USA",
-   "pointsAverage": 0.7521
+   "name": "Gregorio De Leo",
+   "country": "ITA",
+   "pointsAverage": 0.7454
   },
   {
    "rank": 203,
-   "name": "Kazuki Higa",
-   "country": "JPN",
-   "pointsAverage": 0.7519
+   "name": "Dylan Menante",
+   "country": "USA",
+   "pointsAverage": 0.7408
   },
   {
    "rank": 204,
-   "name": "Brian Campbell",
-   "country": "USA",
-   "pointsAverage": 0.7514
+   "name": "Kazuki Higa",
+   "country": "JPN",
+   "pointsAverage": 0.7382
   },
   {
    "rank": 205,
-   "name": "Jesper Svensson",
-   "country": "SWE",
-   "pointsAverage": 0.7471
+   "name": "Richard Sterne",
+   "country": "ZAF",
+   "pointsAverage": 0.7343
   },
   {
    "rank": 206,
-   "name": "Elvis Smylie",
-   "country": "AUS",
-   "pointsAverage": 0.745
+   "name": "Tony Finau",
+   "country": "USA",
+   "pointsAverage": 0.7342
   },
   {
    "rank": 207,
-   "name": "Wang Wei Hsuan",
-   "country": "TWN",
-   "pointsAverage": 0.7326
+   "name": "Jesper Svensson",
+   "country": "SWE",
+   "pointsAverage": 0.7338
   },
   {
    "rank": 208,
-   "name": "Kazuma Kobori",
-   "country": "NZL",
-   "pointsAverage": 0.7322
+   "name": "Brian Campbell",
+   "country": "USA",
+   "pointsAverage": 0.7282
   },
   {
    "rank": 209,
-   "name": "Takumi Kanaya",
-   "country": "JPN",
-   "pointsAverage": 0.7318
+   "name": "Wang Wei Hsuan",
+   "country": "TWN",
+   "pointsAverage": 0.7254
   },
   {
    "rank": 210,
-   "name": "Seonghyeon Kim",
-   "country": "KOR",
-   "pointsAverage": 0.7279
+   "name": "Kazuma Kobori",
+   "country": "NZL",
+   "pointsAverage": 0.7199
   },
   {
    "rank": 211,
-   "name": "Frederic LaCroix",
-   "country": "FRA",
-   "pointsAverage": 0.7238
+   "name": "Takumi Kanaya",
+   "country": "JPN",
+   "pointsAverage": 0.7178
   },
   {
    "rank": 212,
-   "name": "Richard Sterne",
-   "country": "ZAF",
-   "pointsAverage": 0.7222
+   "name": "Seonghyeon Kim",
+   "country": "KOR",
+   "pointsAverage": 0.7097
   },
   {
    "rank": 213,
    "name": "A.J. Ewart",
    "country": "CAN",
-   "pointsAverage": 0.7192
+   "pointsAverage": 0.7096
   },
   {
    "rank": 214,
    "name": "Minhyuk Song",
    "country": "KOR",
-   "pointsAverage": 0.7105
+   "pointsAverage": 0.7048
   },
   {
    "rank": 215,
    "name": "Frederik Schott",
    "country": "DEU",
-   "pointsAverage": 0.7101
+   "pointsAverage": 0.7046
   },
   {
    "rank": 216,
    "name": "Etienne Papineau",
    "country": "CAN",
-   "pointsAverage": 0.7064
+   "pointsAverage": 0.7012
   },
   {
    "rank": 217,
-   "name": "Hunter Eichhorn",
-   "country": "USA",
-   "pointsAverage": 0.704
+   "name": "Thorbjorn Olesen",
+   "country": "DNK",
+   "pointsAverage": 0.6984
   },
   {
    "rank": 218,
-   "name": "Thorbjorn Olesen",
-   "country": "DNK",
-   "pointsAverage": 0.7024
+   "name": "Dean Burmester",
+   "country": "ZAF",
+   "pointsAverage": 0.6978
   },
   {
    "rank": 219,
-   "name": "Jeremy Gandon",
-   "country": "FRA",
-   "pointsAverage": 0.6979
+   "name": "Hunter Eichhorn",
+   "country": "USA",
+   "pointsAverage": 0.6946
   },
   {
    "rank": 220,
-   "name": "MJ Daffue",
-   "country": "ZAF",
-   "pointsAverage": 0.6932
+   "name": "Jorge Campillo",
+   "country": "ESP",
+   "pointsAverage": 0.6878
   },
   {
    "rank": 221,
-   "name": "Dean Burmester",
-   "country": "ZAF",
-   "pointsAverage": 0.6922
+   "name": "Carlos Ortiz",
+   "country": "MEX",
+   "pointsAverage": 0.6862
   },
   {
    "rank": 222,
-   "name": "Carlos Ortiz",
-   "country": "MEX",
-   "pointsAverage": 0.6914
+   "name": "MJ Daffue",
+   "country": "ZAF",
+   "pointsAverage": 0.6849
   },
   {
    "rank": 223,
-   "name": "Jorge Campillo",
-   "country": "ESP",
-   "pointsAverage": 0.6895
+   "name": "Jeremy Gandon",
+   "country": "FRA",
+   "pointsAverage": 0.6843
   },
   {
    "rank": 224,
    "name": "Yubin Jang",
    "country": "KOR",
-   "pointsAverage": 0.6866
+   "pointsAverage": 0.6795
   },
   {
    "rank": 225,
-   "name": "Daniel Da Costa Rodrigues",
-   "country": "PRT",
-   "pointsAverage": 0.6857
+   "name": "Guido Migliozzi",
+   "country": "ITA",
+   "pointsAverage": 0.679
   },
   {
    "rank": 226,
-   "name": "Hayden Springer",
-   "country": "USA",
-   "pointsAverage": 0.6846
+   "name": "Daniel Da Costa Rodrigues",
+   "country": "PRT",
+   "pointsAverage": 0.6778
   },
   {
    "rank": 227,
-   "name": "Zhou Yanhan",
-   "country": "CHN",
-   "pointsAverage": 0.6748
+   "name": "Hayden Springer",
+   "country": "USA",
+   "pointsAverage": 0.6751
   },
   {
    "rank": 228,
-   "name": "Guido Migliozzi",
-   "country": "ITA",
-   "pointsAverage": 0.6738
+   "name": "Marc Leishman",
+   "country": "AUS",
+   "pointsAverage": 0.6672
   },
   {
    "rank": 229,
    "name": "Stefano Mazzoli",
    "country": "ITA",
-   "pointsAverage": 0.6703
+   "pointsAverage": 0.6611
   },
   {
    "rank": 230,
-   "name": "Ian Gilligan",
-   "country": "USA",
-   "pointsAverage": 0.6667
+   "name": "Antoine Rozner",
+   "country": "FRA",
+   "pointsAverage": 0.6586
   },
   {
    "rank": 231,
-   "name": "Joel Dahmen",
+   "name": "Ian Gilligan",
    "country": "USA",
-   "pointsAverage": 0.6665
+   "pointsAverage": 0.658
   },
   {
    "rank": 232,
-   "name": "Derek Hitchner",
-   "country": "USA",
-   "pointsAverage": 0.6606
+   "name": "Karl Vilips",
+   "country": "AUS",
+   "pointsAverage": 0.654
   },
   {
    "rank": 233,
    "name": "Sanghee Lee",
    "country": "KOR",
-   "pointsAverage": 0.66
+   "pointsAverage": 0.6536
   },
   {
-   "rank": 233,
-   "name": "Alejandro del Rey",
-   "country": "ESP",
-   "pointsAverage": 0.66
+   "rank": 234,
+   "name": "Joel Dahmen",
+   "country": "USA",
+   "pointsAverage": 0.6534
   },
   {
    "rank": 235,
-   "name": "Matthieu Pavon",
-   "country": "FRA",
-   "pointsAverage": 0.6562
+   "name": "Derek Hitchner",
+   "country": "USA",
+   "pointsAverage": 0.6513
   },
   {
    "rank": 236,
-   "name": "Vincent Whaley",
-   "country": "USA",
-   "pointsAverage": 0.6502
+   "name": "Zhou Yanhan",
+   "country": "CHN",
+   "pointsAverage": 0.6508
   },
   {
    "rank": 237,
-   "name": "Cooper Dossey",
-   "country": "USA",
-   "pointsAverage": 0.6501
+   "name": "Matthieu Pavon",
+   "country": "FRA",
+   "pointsAverage": 0.6486
   },
   {
    "rank": 238,
-   "name": "Todd Clements",
-   "country": "ENG",
-   "pointsAverage": 0.6497
+   "name": "John Catlin",
+   "country": "USA",
+   "pointsAverage": 0.6436
   },
   {
    "rank": 239,
-   "name": "John Catlin",
+   "name": "Cooper Dossey",
    "country": "USA",
-   "pointsAverage": 0.6489
+   "pointsAverage": 0.6411
   },
   {
    "rank": 240,
    "name": "Ben Silverman",
    "country": "CAN",
-   "pointsAverage": 0.6488
+   "pointsAverage": 0.6397
   },
   {
    "rank": 241,
    "name": "Drew Nesbitt",
    "country": "CAN",
-   "pointsAverage": 0.6483
+   "pointsAverage": 0.6386
   },
   {
    "rank": 242,
-   "name": "Austin Eckroat",
-   "country": "USA",
-   "pointsAverage": 0.6373
+   "name": "Todd Clements",
+   "country": "ENG",
+   "pointsAverage": 0.6381
   },
   {
    "rank": 243,
-   "name": "Antoine Rozner",
-   "country": "FRA",
-   "pointsAverage": 0.6365
+   "name": "Alejandro del Rey",
+   "country": "ESP",
+   "pointsAverage": 0.6378
   },
   {
    "rank": 244,
-   "name": "Adrian Otaegui",
-   "country": "ARE",
-   "pointsAverage": 0.6325
+   "name": "Vincent Whaley",
+   "country": "USA",
+   "pointsAverage": 0.6367
   },
   {
    "rank": 245,
-   "name": "Abraham Ancer",
-   "country": "MEX",
-   "pointsAverage": 0.6313
+   "name": "Julien Guerrier",
+   "country": "FRA",
+   "pointsAverage": 0.6354
   },
   {
    "rank": 246,
-   "name": "Joel Girrbach",
-   "country": "CHE",
-   "pointsAverage": 0.6303
+   "name": "Julien-Alexandre Sale",
+   "country": "FRA",
+   "pointsAverage": 0.6343
   },
   {
    "rank": 247,
-   "name": "Richard T. Lee",
-   "country": "CAN",
-   "pointsAverage": 0.6234
+   "name": "Adrian Otaegui",
+   "country": "ARE",
+   "pointsAverage": 0.6294
   },
   {
    "rank": 248,
-   "name": "Jay Card III",
+   "name": "Austin Eckroat",
    "country": "USA",
-   "pointsAverage": 0.6204
+   "pointsAverage": 0.6255
   },
   {
    "rank": 249,
-   "name": "Julien-Alexandre Sale",
-   "country": "FRA",
-   "pointsAverage": 0.6194
+   "name": "Richard T. Lee",
+   "country": "CAN",
+   "pointsAverage": 0.6236
   },
   {
    "rank": 250,
-   "name": "Robby Shelton IV",
+   "name": "Caleb Surratt",
    "country": "USA",
-   "pointsAverage": 0.6193
+   "pointsAverage": 0.623
   },
   {
    "rank": 251,
-   "name": "Filippo Celli",
-   "country": "ITA",
-   "pointsAverage": 0.6183
+   "name": "Abraham Ancer",
+   "country": "MEX",
+   "pointsAverage": 0.6208
   },
   {
    "rank": 252,
-   "name": "Doyeob Mun",
-   "country": "KOR",
-   "pointsAverage": 0.6149
+   "name": "Joel Girrbach",
+   "country": "CHE",
+   "pointsAverage": 0.6192
   },
   {
    "rank": 253,
-   "name": "Francesco Molinari",
+   "name": "Filippo Celli",
    "country": "ITA",
-   "pointsAverage": 0.6129
+   "pointsAverage": 0.6189
   },
   {
    "rank": 254,
-   "name": "Karl Vilips",
-   "country": "AUS",
-   "pointsAverage": 0.609
+   "name": "Byeong Hun An",
+   "country": "KOR",
+   "pointsAverage": 0.616
   },
   {
    "rank": 255,
-   "name": "Julien Guerrier",
-   "country": "FRA",
-   "pointsAverage": 0.6075
+   "name": "Harold Varner III",
+   "country": "USA",
+   "pointsAverage": 0.6125
   },
   {
    "rank": 256,
-   "name": "Harold Varner III",
+   "name": "Robby Shelton IV",
    "country": "USA",
-   "pointsAverage": 0.6057
+   "pointsAverage": 0.6094
   },
   {
    "rank": 257,
-   "name": "Lanto Griffin",
+   "name": "Jay Card III",
    "country": "USA",
-   "pointsAverage": 0.6046
+   "pointsAverage": 0.6088
   },
   {
    "rank": 258,
-   "name": "John Marshall Butler",
-   "country": "USA",
-   "pointsAverage": 0.6032
+   "name": "Doyeob Mun",
+   "country": "KOR",
+   "pointsAverage": 0.6047
   },
   {
    "rank": 259,
-   "name": "Davis Shore",
-   "country": "USA",
-   "pointsAverage": 0.5998
+   "name": "Francesco Molinari",
+   "country": "ITA",
+   "pointsAverage": 0.6039
   },
   {
    "rank": 260,
-   "name": "Jhonattan Vegas",
-   "country": "VEN",
-   "pointsAverage": 0.5941
+   "name": "Darius Van Driel",
+   "country": "NLD",
+   "pointsAverage": 0.6015
   },
   {
    "rank": 261,
-   "name": "Tom Vaillant",
-   "country": "FRA",
-   "pointsAverage": 0.5885
+   "name": "John Marshall Butler",
+   "country": "USA",
+   "pointsAverage": 0.5967
   },
   {
    "rank": 262,
-   "name": "Michael Johnson",
-   "country": "USA",
-   "pointsAverage": 0.5851
+   "name": "Cameron John",
+   "country": "AUS",
+   "pointsAverage": 0.5955
   },
   {
    "rank": 263,
-   "name": "Cameron John",
-   "country": "AUS",
-   "pointsAverage": 0.5843
+   "name": "Thomas Pieters",
+   "country": "BEL",
+   "pointsAverage": 0.5928
   },
   {
-   "rank": 264,
-   "name": "Scott Jamieson",
-   "country": "SCO",
-   "pointsAverage": 0.5838
+   "rank": 263,
+   "name": "Lanto Griffin",
+   "country": "USA",
+   "pointsAverage": 0.5928
   },
   {
    "rank": 265,
-   "name": "Matt Kuchar",
+   "name": "Davis Shore",
    "country": "USA",
-   "pointsAverage": 0.5833
+   "pointsAverage": 0.5907
   },
   {
    "rank": 266,
-   "name": "Ugo Coussaud",
-   "country": "FRA",
-   "pointsAverage": 0.5738
+   "name": "Scott Jamieson",
+   "country": "SCO",
+   "pointsAverage": 0.5829
   },
   {
    "rank": 267,
-   "name": "Maximilian Steinlechner",
-   "country": "AUT",
-   "pointsAverage": 0.5693
+   "name": "Tom Vaillant",
+   "country": "FRA",
+   "pointsAverage": 0.5817
   },
   {
    "rank": 268,
-   "name": "Yoshinori Fujimoto",
-   "country": "JPN",
-   "pointsAverage": 0.5676
+   "name": "Michael Johnson",
+   "country": "USA",
+   "pointsAverage": 0.5754
   },
   {
    "rank": 269,
-   "name": "Michael La Sasso",
-   "country": "USA",
-   "pointsAverage": 0.5667
+   "name": "Jhonattan Vegas",
+   "country": "VEN",
+   "pointsAverage": 0.5739
   },
   {
-   "rank": 270,
-   "name": "Adam Schenk",
-   "country": "USA",
-   "pointsAverage": 0.5643
+   "rank": 269,
+   "name": "Ugo Coussaud",
+   "country": "FRA",
+   "pointsAverage": 0.5739
   },
   {
    "rank": 271,
-   "name": "Oihan Guillamoundeguy",
-   "country": "FRA",
-   "pointsAverage": 0.5627
+   "name": "Yoshinori Fujimoto",
+   "country": "JPN",
+   "pointsAverage": 0.5728
   },
   {
    "rank": 272,
-   "name": "Riki Kawamoto",
-   "country": "JPN",
-   "pointsAverage": 0.5605
+   "name": "Matt Kuchar",
+   "country": "USA",
+   "pointsAverage": 0.5694
   },
   {
    "rank": 273,
-   "name": "Ren Yonezawa",
-   "country": "JPN",
-   "pointsAverage": 0.5583
+   "name": "Kiradech Aphibarnrat",
+   "country": "THA",
+   "pointsAverage": 0.5681
   },
   {
    "rank": 274,
-   "name": "Luke Clanton",
-   "country": "USA",
-   "pointsAverage": 0.5564
+   "name": "Branden Grace",
+   "country": "ZAF",
+   "pointsAverage": 0.5652
   },
   {
    "rank": 275,
-   "name": "Peter Uihlein",
+   "name": "Michael La Sasso",
    "country": "USA",
-   "pointsAverage": 0.5556
+   "pointsAverage": 0.5608
   },
   {
    "rank": 276,
-   "name": "John Pak",
-   "country": "USA",
-   "pointsAverage": 0.5553
+   "name": "Maximilian Steinlechner",
+   "country": "AUT",
+   "pointsAverage": 0.5596
   },
   {
    "rank": 277,
-   "name": "Nathan Kimsey",
-   "country": "ENG",
-   "pointsAverage": 0.553
+   "name": "Oihan Guillamoundeguy",
+   "country": "FRA",
+   "pointsAverage": 0.5585
   },
   {
    "rank": 278,
-   "name": "Caleb Surratt",
-   "country": "USA",
-   "pointsAverage": 0.5516
+   "name": "Ren Yonezawa",
+   "country": "JPN",
+   "pointsAverage": 0.5578
   },
   {
    "rank": 279,
-   "name": "Dustin Johnson",
+   "name": "Adam Schenk",
    "country": "USA",
-   "pointsAverage": 0.5508
+   "pointsAverage": 0.5519
   },
   {
    "rank": 280,
-   "name": "Branden Grace",
-   "country": "ZAF",
-   "pointsAverage": 0.5488
+   "name": "Riki Kawamoto",
+   "country": "JPN",
+   "pointsAverage": 0.5513
   },
   {
    "rank": 281,
-   "name": "Darius Van Driel",
-   "country": "NLD",
-   "pointsAverage": 0.548
+   "name": "Pavit Tangkamolprasert",
+   "country": "THA",
+   "pointsAverage": 0.5502
   },
   {
    "rank": 282,
-   "name": "Nick Gabrelcik",
+   "name": "Luke Clanton",
    "country": "USA",
-   "pointsAverage": 0.5456
+   "pointsAverage": 0.5492
   },
   {
    "rank": 283,
-   "name": "Kensei Hirata",
-   "country": "JPN",
-   "pointsAverage": 0.5445
+   "name": "John Pak",
+   "country": "USA",
+   "pointsAverage": 0.5462
   },
   {
    "rank": 284,
-   "name": "Thomas Ponder",
+   "name": "Peter Uihlein",
    "country": "USA",
-   "pointsAverage": 0.5442
+   "pointsAverage": 0.5459
   },
   {
    "rank": 285,
-   "name": "Pavit Tangkamolprasert",
-   "country": "THA",
-   "pointsAverage": 0.5441
+   "name": "Dustin Johnson",
+   "country": "USA",
+   "pointsAverage": 0.5426
   },
   {
    "rank": 286,
-   "name": "Anthony Kim",
-   "country": "USA",
-   "pointsAverage": 0.5419
-  },
-  {
-   "rank": 286,
-   "name": "Thomas Pieters",
-   "country": "BEL",
-   "pointsAverage": 0.5419
-  },
-  {
-   "rank": 288,
-   "name": "Taylor Dickson",
-   "country": "USA",
-   "pointsAverage": 0.5418
-  },
-  {
-   "rank": 289,
-   "name": "Cole Hammer",
-   "country": "USA",
-   "pointsAverage": 0.5413
-  },
-  {
-   "rank": 290,
-   "name": "Chan Choi",
-   "country": "KOR",
-   "pointsAverage": 0.5405
-  },
-  {
-   "rank": 291,
-   "name": "Dominic Foos",
+   "name": "Thomas Rosenmueller",
    "country": "DEU",
-   "pointsAverage": 0.5398
+   "pointsAverage": 0.5392
   },
   {
-   "rank": 292,
-   "name": "Hamish Brown",
-   "country": "DNK",
+   "rank": 287,
+   "name": "Nathan Kimsey",
+   "country": "ENG",
    "pointsAverage": 0.5385
   },
   {
-   "rank": 293,
-   "name": "Byeong Hun An",
-   "country": "KOR",
+   "rank": 288,
+   "name": "Nick Gabrelcik",
+   "country": "USA",
    "pointsAverage": 0.5384
   },
   {
-   "rank": 294,
-   "name": "Rafa Cabrera Bello",
-   "country": "ESP",
+   "rank": 289,
+   "name": "Kensei Hirata",
+   "country": "JPN",
    "pointsAverage": 0.5381
   },
   {
-   "rank": 295,
-   "name": "John VanDerLaan",
+   "rank": 290,
+   "name": "Thomas Ponder",
    "country": "USA",
-   "pointsAverage": 0.5377
+   "pointsAverage": 0.5368
+  },
+  {
+   "rank": 291,
+   "name": "Chan Choi",
+   "country": "KOR",
+   "pointsAverage": 0.5342
+  },
+  {
+   "rank": 291,
+   "name": "Cole Hammer",
+   "country": "USA",
+   "pointsAverage": 0.5342
+  },
+  {
+   "rank": 293,
+   "name": "Taylor Dickson",
+   "country": "USA",
+   "pointsAverage": 0.5336
+  },
+  {
+   "rank": 294,
+   "name": "Anthony Kim",
+   "country": "USA",
+   "pointsAverage": 0.5334
+  },
+  {
+   "rank": 295,
+   "name": "Hamish Brown",
+   "country": "DNK",
+   "pointsAverage": 0.5328
   },
   {
    "rank": 296,
-   "name": "Thomas Rosenmueller",
+   "name": "Dominic Foos",
    "country": "DEU",
-   "pointsAverage": 0.5373
+   "pointsAverage": 0.5323
   },
   {
    "rank": 297,
-   "name": "Caleb VanArragon",
+   "name": "John VanDerLaan",
    "country": "USA",
-   "pointsAverage": 0.5318
+   "pointsAverage": 0.5296
   },
   {
    "rank": 298,
-   "name": "Ding Wenyi",
-   "country": "CHN",
-   "pointsAverage": 0.5236
+   "name": "Jeunghun Wang",
+   "country": "KOR",
+   "pointsAverage": 0.5293
   },
   {
    "rank": 299,
-   "name": "Hiroshi Iwata",
-   "country": "JPN",
-   "pointsAverage": 0.5229
+   "name": "Rafa Cabrera Bello",
+   "country": "ESP",
+   "pointsAverage": 0.5288
   },
   {
    "rank": 300,
-   "name": "Sam Bairstow",
-   "country": "ENG",
-   "pointsAverage": 0.5223
+   "name": "Ding Wenyi",
+   "country": "CHN",
+   "pointsAverage": 0.5252
   },
   {
    "rank": 301,
-   "name": "Jeunghun Wang",
-   "country": "KOR",
-   "pointsAverage": 0.5221
+   "name": "Hiroshi Iwata",
+   "country": "JPN",
+   "pointsAverage": 0.5241
   },
   {
    "rank": 302,
-   "name": "Paul Casey",
-   "country": "ENG",
-   "pointsAverage": 0.5208
+   "name": "Caleb VanArragon",
+   "country": "USA",
+   "pointsAverage": 0.5237
   },
   {
-   "rank": 303,
+   "rank": 302,
    "name": "Ryosuke Kinoshita",
    "country": "JPN",
-   "pointsAverage": 0.5207
+   "pointsAverage": 0.5237
   },
   {
    "rank": 304,
-   "name": "Hung Chien-Yao",
-   "country": "TWN",
-   "pointsAverage": 0.5183
+   "name": "Pablo Ereno Perez",
+   "country": "ESP",
+   "pointsAverage": 0.5184
   },
   {
    "rank": 305,
-   "name": "Pablo Ereno Perez",
-   "country": "ESP",
-   "pointsAverage": 0.5177
+   "name": "Hung Chien-Yao",
+   "country": "TWN",
+   "pointsAverage": 0.515
   },
   {
    "rank": 306,
-   "name": "Yurav Premlall",
-   "country": "ZAF",
-   "pointsAverage": 0.5158
+   "name": "Paul Casey",
+   "country": "ENG",
+   "pointsAverage": 0.5146
   },
   {
    "rank": 307,
-   "name": "Gordon Sargent",
-   "country": "USA",
-   "pointsAverage": 0.5142
+   "name": "Sam Bairstow",
+   "country": "ENG",
+   "pointsAverage": 0.5109
   },
   {
    "rank": 308,
-   "name": "David Law",
-   "country": "SCO",
-   "pointsAverage": 0.5141
+   "name": "Gordon Sargent",
+   "country": "USA",
+   "pointsAverage": 0.5088
   },
   {
    "rank": 309,
-   "name": "Marc Leishman",
-   "country": "AUS",
-   "pointsAverage": 0.5122
+   "name": "Yurav Premlall",
+   "country": "ZAF",
+   "pointsAverage": 0.5084
   },
   {
    "rank": 310,
-   "name": "Barend Botha",
-   "country": "ZAF",
-   "pointsAverage": 0.5115
+   "name": "David Law",
+   "country": "SCO",
+   "pointsAverage": 0.5048
   },
   {
    "rank": 311,
-   "name": "Patrick Fishburn",
-   "country": "USA",
-   "pointsAverage": 0.5111
+   "name": "Barend Botha",
+   "country": "ZAF",
+   "pointsAverage": 0.5043
   },
   {
    "rank": 312,
-   "name": "David Skinns",
-   "country": "ENG",
-   "pointsAverage": 0.507
+   "name": "Patrick Fishburn",
+   "country": "USA",
+   "pointsAverage": 0.5002
   },
   {
    "rank": 313,
-   "name": "Kiradech Aphibarnrat",
-   "country": "THA",
-   "pointsAverage": 0.5066
-  },
-  {
-   "rank": 314,
-   "name": "Davis Chatfield",
-   "country": "USA",
-   "pointsAverage": 0.5032
-  },
-  {
-   "rank": 314,
    "name": "Frankie Harris",
    "country": "USA",
-   "pointsAverage": 0.5032
+   "pointsAverage": 0.4978
+  },
+  {
+   "rank": 314,
+   "name": "David Skinns",
+   "country": "ENG",
+   "pointsAverage": 0.4974
+  },
+  {
+   "rank": 315,
+   "name": "Justin Biwer",
+   "country": "USA",
+   "pointsAverage": 0.4958
   },
   {
    "rank": 316,
    "name": "Brice Garnett",
    "country": "USA",
-   "pointsAverage": 0.5028
+   "pointsAverage": 0.4945
   },
   {
    "rank": 317,
-   "name": "Taylor Montgomery",
+   "name": "Kevin Streelman",
    "country": "USA",
-   "pointsAverage": 0.5027
+   "pointsAverage": 0.494
   },
   {
    "rank": 318,
    "name": "Chan Kim",
    "country": "USA",
-   "pointsAverage": 0.5022
+   "pointsAverage": 0.4935
   },
   {
    "rank": 319,
-   "name": "Justin Biwer",
+   "name": "Taylor Montgomery",
    "country": "USA",
-   "pointsAverage": 0.5005
+   "pointsAverage": 0.4924
   },
   {
    "rank": 320,
-   "name": "Kevin Streelman",
+   "name": "Davis Chatfield",
    "country": "USA",
-   "pointsAverage": 0.4993
+   "pointsAverage": 0.4921
   },
   {
    "rank": 321,
    "name": "John Gough",
    "country": "ENG",
-   "pointsAverage": 0.4961
+   "pointsAverage": 0.4895
   },
   {
    "rank": 322,
    "name": "Shugo Imahira",
    "country": "JPN",
-   "pointsAverage": 0.4939
+   "pointsAverage": 0.4846
   },
   {
    "rank": 323,
    "name": "Paul Peterson",
    "country": "USA",
-   "pointsAverage": 0.492
+   "pointsAverage": 0.4839
   },
   {
    "rank": 324,
    "name": "Ricardo Gouveia",
    "country": "PRT",
-   "pointsAverage": 0.4884
+   "pointsAverage": 0.4754
   },
   {
    "rank": 325,
-   "name": "Jacques Kruyswijk",
-   "country": "ZAF",
-   "pointsAverage": 0.4825
+   "name": "Sanghun Shin",
+   "country": "KOR",
+   "pointsAverage": 0.4731
   },
   {
    "rank": 326,
-   "name": "Tapio Pulkkanen",
-   "country": "FIN",
-   "pointsAverage": 0.4823
+   "name": "Wu Ashun",
+   "country": "CHN",
+   "pointsAverage": 0.4727
   },
   {
    "rank": 327,
-   "name": "Emilio Gonzalez",
-   "country": "MEX",
-   "pointsAverage": 0.4808
+   "name": "Jacques Kruyswijk",
+   "country": "ZAF",
+   "pointsAverage": 0.4702
   },
   {
    "rank": 328,
    "name": "Ryo Ishikawa",
    "country": "JPN",
-   "pointsAverage": 0.4763
+   "pointsAverage": 0.4698
   },
   {
    "rank": 329,
-   "name": "Sam Ryder",
-   "country": "USA",
-   "pointsAverage": 0.4753
+   "name": "Emilio Gonzalez",
+   "country": "MEX",
+   "pointsAverage": 0.4665
   },
   {
    "rank": 330,
-   "name": "Sanghun Shin",
-   "country": "KOR",
-   "pointsAverage": 0.4747
+   "name": "Trevor Cone",
+   "country": "USA",
+   "pointsAverage": 0.4661
   },
   {
    "rank": 331,
-   "name": "Trevor Cone",
-   "country": "USA",
-   "pointsAverage": 0.4737
+   "name": "Tapio Pulkkanen",
+   "country": "FIN",
+   "pointsAverage": 0.4659
   },
   {
    "rank": 332,
-   "name": "Danny Walker",
-   "country": "USA",
-   "pointsAverage": 0.4678
+   "name": "Jazz Janewattananond",
+   "country": "THA",
+   "pointsAverage": 0.4647
   },
   {
    "rank": 333,
    "name": "Logan McAllister",
    "country": "USA",
-   "pointsAverage": 0.4627
+   "pointsAverage": 0.4624
   },
   {
    "rank": 334,
-   "name": "Joe Highsmith",
+   "name": "Sam Ryder",
    "country": "USA",
-   "pointsAverage": 0.4609
+   "pointsAverage": 0.4612
   },
   {
    "rank": 335,
-   "name": "Jazz Janewattananond",
-   "country": "THA",
-   "pointsAverage": 0.4603
+   "name": "Austin Bautista",
+   "country": "AUS",
+   "pointsAverage": 0.46
   },
   {
    "rank": 336,
-   "name": "Joey Savoie",
-   "country": "CAN",
-   "pointsAverage": 0.4601
+   "name": "Danny Walker",
+   "country": "USA",
+   "pointsAverage": 0.4581
   },
   {
    "rank": 337,
-   "name": "Austin Bautista",
-   "country": "AUS",
-   "pointsAverage": 0.4599
+   "name": "Joey Savoie",
+   "country": "CAN",
+   "pointsAverage": 0.4567
   },
   {
    "rank": 338,
-   "name": "Ben Carr",
-   "country": "USA",
-   "pointsAverage": 0.4582
+   "name": "Taichi Kho",
+   "country": "HKG",
+   "pointsAverage": 0.4533
   },
   {
    "rank": 339,
-   "name": "Wu Ashun",
-   "country": "CHN",
-   "pointsAverage": 0.4571
+   "name": "Ben Carr",
+   "country": "USA",
+   "pointsAverage": 0.4524
   },
   {
    "rank": 340,
-   "name": "Richard Mansell",
-   "country": "ENG",
-   "pointsAverage": 0.4541
+   "name": "Ryo Katsumata",
+   "country": "JPN",
+   "pointsAverage": 0.4519
   },
   {
    "rank": 341,
    "name": "Joseph Bramlett",
    "country": "USA",
-   "pointsAverage": 0.453
+   "pointsAverage": 0.4445
   },
   {
    "rank": 342,
-   "name": "Johannes Veerman",
-   "country": "USA",
-   "pointsAverage": 0.4527
+   "name": "Kosuke Sunagawa",
+   "country": "JPN",
+   "pointsAverage": 0.444
   },
   {
    "rank": 343,
-   "name": "Taichi Kho",
-   "country": "HKG",
-   "pointsAverage": 0.4514
+   "name": "Louis Albertse",
+   "country": "ZAF",
+   "pointsAverage": 0.443
   },
   {
    "rank": 344,
-   "name": "Ian Snyman",
-   "country": "ZAF",
-   "pointsAverage": 0.4493
+   "name": "Joe Highsmith",
+   "country": "USA",
+   "pointsAverage": 0.4429
   },
   {
-   "rank": 345,
-   "name": "Kosuke Sunagawa",
-   "country": "JPN",
-   "pointsAverage": 0.4473
+   "rank": 344,
+   "name": "Romain Langasque",
+   "country": "FRA",
+   "pointsAverage": 0.4429
   },
   {
    "rank": 346,
-   "name": "Louis Albertse",
-   "country": "ZAF",
-   "pointsAverage": 0.4472
+   "name": "Johannes Veerman",
+   "country": "USA",
+   "pointsAverage": 0.4424
   },
   {
    "rank": 347,
-   "name": "Tatsunori Shogenji",
-   "country": "JPN",
-   "pointsAverage": 0.4406
+   "name": "Ian Snyman",
+   "country": "ZAF",
+   "pointsAverage": 0.4423
   },
   {
    "rank": 348,
-   "name": "Adam Hadwin",
-   "country": "CAN",
-   "pointsAverage": 0.4404
+   "name": "Sebastian Soderberg",
+   "country": "SWE",
+   "pointsAverage": 0.4363
   },
   {
    "rank": 349,
-   "name": "Jeremy Paul",
-   "country": "DEU",
-   "pointsAverage": 0.4383
-  },
-  {
-   "rank": 350,
-   "name": "Hank Lebioda",
-   "country": "USA",
-   "pointsAverage": 0.4339
-  },
-  {
-   "rank": 351,
-   "name": "Chris Wood",
-   "country": "ENG",
-   "pointsAverage": 0.4333
-  },
-  {
-   "rank": 352,
-   "name": "Travis Trace",
-   "country": "USA",
-   "pointsAverage": 0.4326
-  },
-  {
-   "rank": 353,
-   "name": "Zack Fischer",
-   "country": "USA",
-   "pointsAverage": 0.4325
-  },
-  {
-   "rank": 354,
-   "name": "Corey Pereira",
-   "country": "USA",
+   "name": "Adam Hadwin",
+   "country": "CAN",
    "pointsAverage": 0.4324
   },
   {
-   "rank": 355,
-   "name": "James Nicholas",
+   "rank": 350,
+   "name": "Tatsunori Shogenji",
+   "country": "JPN",
+   "pointsAverage": 0.4323
+  },
+  {
+   "rank": 351,
+   "name": "Jeremy Paul",
+   "country": "DEU",
+   "pointsAverage": 0.4316
+  },
+  {
+   "rank": 352,
+   "name": "Richard Mansell",
+   "country": "ENG",
+   "pointsAverage": 0.4303
+  },
+  {
+   "rank": 353,
+   "name": "Corey Pereira",
    "country": "USA",
-   "pointsAverage": 0.4322
+   "pointsAverage": 0.4281
+  },
+  {
+   "rank": 354,
+   "name": "Yongjun Bae",
+   "country": "KOR",
+   "pointsAverage": 0.4275
+  },
+  {
+   "rank": 355,
+   "name": "Chris Wood",
+   "country": "ENG",
+   "pointsAverage": 0.4268
   },
   {
    "rank": 356,
-   "name": "Yongjun Bae",
-   "country": "KOR",
-   "pointsAverage": 0.4317
+   "name": "Travis Trace",
+   "country": "USA",
+   "pointsAverage": 0.4266
   },
   {
    "rank": 357,
-   "name": "Romain Langasque",
-   "country": "FRA",
-   "pointsAverage": 0.4312
+   "name": "Zack Fischer",
+   "country": "USA",
+   "pointsAverage": 0.426
   },
   {
    "rank": 358,
-   "name": "Pontus Nyholm",
-   "country": "SWE",
-   "pointsAverage": 0.4296
+   "name": "Haydn Barron",
+   "country": "AUS",
+   "pointsAverage": 0.4248
   },
   {
    "rank": 359,
-   "name": "Haydn Barron",
-   "country": "AUS",
-   "pointsAverage": 0.4285
+   "name": "James Nicholas",
+   "country": "USA",
+   "pointsAverage": 0.4244
   },
   {
    "rank": 360,
-   "name": "Noah Goodwin",
-   "country": "USA",
-   "pointsAverage": 0.4257
+   "name": "Mikumu Horikawa",
+   "country": "JPN",
+   "pointsAverage": 0.4224
   },
   {
    "rank": 361,
-   "name": "Mikumu Horikawa",
-   "country": "JPN",
-   "pointsAverage": 0.4251
+   "name": "Hank Lebioda",
+   "country": "USA",
+   "pointsAverage": 0.4211
   },
   {
    "rank": 362,
-   "name": "Taehoon Ok",
-   "country": "KOR",
-   "pointsAverage": 0.4245
+   "name": "Pontus Nyholm",
+   "country": "SWE",
+   "pointsAverage": 0.4199
   },
   {
    "rank": 363,
-   "name": "Yosuke Asaji",
-   "country": "JPN",
-   "pointsAverage": 0.4176
+   "name": "Noah Goodwin",
+   "country": "USA",
+   "pointsAverage": 0.4177
   },
   {
    "rank": 364,
-   "name": "Satoshi Kodaira",
-   "country": "JPN",
-   "pointsAverage": 0.4149
+   "name": "Paul Waring",
+   "country": "ENG",
+   "pointsAverage": 0.4166
   },
   {
    "rank": 365,
-   "name": "Chanmin Jung",
+   "name": "Taehoon Ok",
    "country": "KOR",
-   "pointsAverage": 0.4143
+   "pointsAverage": 0.4147
   },
   {
    "rank": 366,
-   "name": "Samuel Simpson",
-   "country": "ZAF",
-   "pointsAverage": 0.4121
+   "name": "Sebastian Friedrichsen",
+   "country": "DNK",
+   "pointsAverage": 0.4131
   },
   {
    "rank": 367,
-   "name": "Charlie Crockett",
-   "country": "ENG",
-   "pointsAverage": 0.4106
+   "name": "Chanmin Jung",
+   "country": "KOR",
+   "pointsAverage": 0.4122
   },
   {
    "rank": 368,
-   "name": "Trent Phillips",
-   "country": "USA",
-   "pointsAverage": 0.4104
+   "name": "Yosuke Asaji",
+   "country": "JPN",
+   "pointsAverage": 0.4105
   },
   {
    "rank": 369,
-   "name": "Isaiah Salinda",
-   "country": "USA",
-   "pointsAverage": 0.4103
+   "name": "Charlie Lindh",
+   "country": "SWE",
+   "pointsAverage": 0.4095
   },
   {
    "rank": 370,
-   "name": "Aguri Iwasaki",
+   "name": "Satoshi Kodaira",
    "country": "JPN",
-   "pointsAverage": 0.4088
+   "pointsAverage": 0.4092
   },
   {
    "rank": 371,
-   "name": "Jackson Buchanan",
-   "country": "USA",
-   "pointsAverage": 0.4086
+   "name": "Charlie Crockett",
+   "country": "ENG",
+   "pointsAverage": 0.409
   },
   {
    "rank": 372,
-   "name": "Matthew Southgate",
-   "country": "ENG",
-   "pointsAverage": 0.4066
+   "name": "Samuel Simpson",
+   "country": "ZAF",
+   "pointsAverage": 0.4072
   },
   {
    "rank": 373,
-   "name": "William Sides",
-   "country": "USA",
-   "pointsAverage": 0.4063
+   "name": "Suteepat Prateeptienchai",
+   "country": "THA",
+   "pointsAverage": 0.4066
   },
   {
    "rank": 374,
-   "name": "Charlie Lindh",
-   "country": "SWE",
-   "pointsAverage": 0.406
+   "name": "William Sides",
+   "country": "USA",
+   "pointsAverage": 0.4044
   },
   {
    "rank": 375,
-   "name": "Sebastian Soderberg",
-   "country": "SWE",
-   "pointsAverage": 0.4059
-  },
-  {
-   "rank": 376,
-   "name": "Mason Andersen",
-   "country": "USA",
-   "pointsAverage": 0.4045
-  },
-  {
-   "rank": 377,
-   "name": "Justin Lower",
-   "country": "USA",
+   "name": "Aguri Iwasaki",
+   "country": "JPN",
    "pointsAverage": 0.404
   },
   {
+   "rank": 376,
+   "name": "Jackson Buchanan",
+   "country": "USA",
+   "pointsAverage": 0.4034
+  },
+  {
+   "rank": 377,
+   "name": "Trent Phillips",
+   "country": "USA",
+   "pointsAverage": 0.403
+  },
+  {
    "rank": 378,
-   "name": "Suteepat Prateeptienchai",
-   "country": "THA",
-   "pointsAverage": 0.4038
+   "name": "Matthew Southgate",
+   "country": "ENG",
+   "pointsAverage": 0.4007
   },
   {
    "rank": 379,
-   "name": "Jorge Fernandez-Valdes",
-   "country": "ARG",
-   "pointsAverage": 0.4028
+   "name": "Isaiah Salinda",
+   "country": "USA",
+   "pointsAverage": 0.3996
   },
   {
    "rank": 380,
-   "name": "Renato Paratore",
-   "country": "ITA",
-   "pointsAverage": 0.4011
+   "name": "Mason Andersen",
+   "country": "USA",
+   "pointsAverage": 0.3985
   },
   {
    "rank": 381,
-   "name": "Seungyul Noh",
-   "country": "KOR",
-   "pointsAverage": 0.3994
+   "name": "Jorge Fernandez-Valdes",
+   "country": "ARG",
+   "pointsAverage": 0.3962
   },
   {
    "rank": 382,
-   "name": "Lee Westwood",
-   "country": "ENG",
-   "pointsAverage": 0.3949
+   "name": "Sarit Suwannarut",
+   "country": "THA",
+   "pointsAverage": 0.3953
   },
   {
    "rank": 383,
-   "name": "Jeffrey Kang",
-   "country": "USA",
-   "pointsAverage": 0.3943
+   "name": "Matteo Manassero",
+   "country": "ITA",
+   "pointsAverage": 0.3952
   },
   {
    "rank": 384,
-   "name": "Matteo Manassero",
-   "country": "ITA",
-   "pointsAverage": 0.3938
+   "name": "Justin Lower",
+   "country": "USA",
+   "pointsAverage": 0.394
   },
   {
    "rank": 385,
-   "name": "Hugo Townsend",
-   "country": "SWE",
-   "pointsAverage": 0.3932
+   "name": "Seungyul Noh",
+   "country": "KOR",
+   "pointsAverage": 0.3933
   },
   {
    "rank": 386,
-   "name": "Brandon Stone",
-   "country": "ZAF",
-   "pointsAverage": 0.3887
+   "name": "Renato Paratore",
+   "country": "ITA",
+   "pointsAverage": 0.3914
   },
   {
    "rank": 387,
-   "name": "Younghan Song",
-   "country": "KOR",
-   "pointsAverage": 0.3886
+   "name": "Lee Westwood",
+   "country": "ENG",
+   "pointsAverage": 0.3894
   },
   {
    "rank": 388,
-   "name": "Kyle Westmoreland",
-   "country": "USA",
-   "pointsAverage": 0.3847
+   "name": "Adam Wallin",
+   "country": "SWE",
+   "pointsAverage": 0.3879
   },
   {
    "rank": 389,
-   "name": "Ryo Katsumata",
-   "country": "JPN",
-   "pointsAverage": 0.3844
+   "name": "Younghan Song",
+   "country": "KOR",
+   "pointsAverage": 0.3878
   },
   {
    "rank": 390,
-   "name": "Adam Wallin",
+   "name": "Hugo Townsend",
    "country": "SWE",
-   "pointsAverage": 0.3836
+   "pointsAverage": 0.3857
   },
   {
    "rank": 391,
+   "name": "Jeffrey Kang",
+   "country": "USA",
+   "pointsAverage": 0.3852
+  },
+  {
+   "rank": 392,
    "name": "Nick Dunlap",
    "country": "USA",
-   "pointsAverage": 0.3835
-  },
-  {
-   "rank": 391,
-   "name": "Daniel van Tonder",
-   "country": "ZAF",
-   "pointsAverage": 0.3835
+   "pointsAverage": 0.3841
   },
   {
    "rank": 393,
-   "name": "Julian Suri",
-   "country": "USA",
-   "pointsAverage": 0.3814
+   "name": "Brandon Stone",
+   "country": "ZAF",
+   "pointsAverage": 0.3813
   },
   {
    "rank": 394,
-   "name": "Patrick Flavin",
-   "country": "USA",
-   "pointsAverage": 0.3802
+   "name": "Daniel van Tonder",
+   "country": "ZAF",
+   "pointsAverage": 0.3771
   },
   {
    "rank": 395,
-   "name": "Tomohiro Ishizaka",
-   "country": "JPN",
-   "pointsAverage": 0.3789
+   "name": "Kyle Westmoreland",
+   "country": "USA",
+   "pointsAverage": 0.3766
   },
   {
    "rank": 396,
-   "name": "Andrew Wilson",
-   "country": "ENG",
-   "pointsAverage": 0.377
+   "name": "Patrick Flavin",
+   "country": "USA",
+   "pointsAverage": 0.3748
   },
   {
    "rank": 397,
    "name": "Taihei Sato",
    "country": "JPN",
-   "pointsAverage": 0.3769
+   "pointsAverage": 0.3745
   },
   {
    "rank": 398,
-   "name": "Marcel Schneider",
-   "country": "DEU",
-   "pointsAverage": 0.3741
+   "name": "Andrew Wilson",
+   "country": "ENG",
+   "pointsAverage": 0.3734
   },
   {
    "rank": 399,
-   "name": "Mitchell Meissner",
+   "name": "Julian Suri",
    "country": "USA",
-   "pointsAverage": 0.374
+   "pointsAverage": 0.3726
   },
   {
-   "rank": 399,
-   "name": "Jimmy Stanger",
-   "country": "USA",
-   "pointsAverage": 0.374
+   "rank": 400,
+   "name": "Liam Nolan",
+   "country": "IRL",
+   "pointsAverage": 0.3725
   },
   {
    "rank": 401,
-   "name": "Liam Nolan",
-   "country": "IRL",
+   "name": "Junghwan Lee",
+   "country": "KOR",
    "pointsAverage": 0.3713
   },
   {
    "rank": 402,
-   "name": "Sebastian Friedrichsen",
-   "country": "DNK",
-   "pointsAverage": 0.3706
+   "name": "Tomohiro Ishizaka",
+   "country": "JPN",
+   "pointsAverage": 0.3693
   },
   {
    "rank": 403,
-   "name": "Marcus Kinhult",
-   "country": "SWE",
-   "pointsAverage": 0.3703
+   "name": "Jimmy Stanger",
+   "country": "USA",
+   "pointsAverage": 0.3691
   },
   {
    "rank": 404,
-   "name": "Rory Franssen",
-   "country": "SCO",
-   "pointsAverage": 0.3678
+   "name": "Mitchell Meissner",
+   "country": "USA",
+   "pointsAverage": 0.3649
   },
   {
    "rank": 405,
-   "name": "Benjamin Taylor",
+   "name": "Eddie Pepperell",
    "country": "ENG",
-   "pointsAverage": 0.3645
+   "pointsAverage": 0.3648
   },
   {
    "rank": 406,
-   "name": "Eddie Pepperell",
-   "country": "ENG",
-   "pointsAverage": 0.3615
+   "name": "Marcel Schneider",
+   "country": "DEU",
+   "pointsAverage": 0.3644
   },
   {
    "rank": 407,
-   "name": "William Gordon",
-   "country": "USA",
-   "pointsAverage": 0.3614
+   "name": "Rory Franssen",
+   "country": "SCO",
+   "pointsAverage": 0.3629
   },
   {
    "rank": 408,
-   "name": "Junghwan Lee",
-   "country": "KOR",
-   "pointsAverage": 0.3613
+   "name": "Marcus Kinhult",
+   "country": "SWE",
+   "pointsAverage": 0.3628
   },
   {
    "rank": 409,
-   "name": "Austen Truslow",
-   "country": "USA",
-   "pointsAverage": 0.3595
+   "name": "Benjamin Taylor",
+   "country": "ENG",
+   "pointsAverage": 0.3577
   },
   {
    "rank": 410,
-   "name": "Nicolo Galletti",
+   "name": "William Gordon",
    "country": "USA",
-   "pointsAverage": 0.3588
+   "pointsAverage": 0.356
   },
   {
    "rank": 411,
-   "name": "Danthai Boonma",
-   "country": "THA",
-   "pointsAverage": 0.3579
+   "name": "Connor Syme",
+   "country": "SCO",
+   "pointsAverage": 0.3549
   },
   {
    "rank": 412,
-   "name": "Connor Syme",
-   "country": "SCO",
-   "pointsAverage": 0.3573
+   "name": "Austen Truslow",
+   "country": "USA",
+   "pointsAverage": 0.3548
   },
   {
    "rank": 413,
-   "name": "Paul Waring",
-   "country": "ENG",
-   "pointsAverage": 0.3563
+   "name": "Nicolo Galletti",
+   "country": "USA",
+   "pointsAverage": 0.3515
   },
   {
    "rank": 414,
-   "name": "William Cannon",
-   "country": "USA",
-   "pointsAverage": 0.3552
+   "name": "Danthai Boonma",
+   "country": "THA",
+   "pointsAverage": 0.3511
   },
   {
    "rank": 415,
-   "name": "Nick Voke",
-   "country": "NZL",
-   "pointsAverage": 0.3518
+   "name": "William Cannon",
+   "country": "USA",
+   "pointsAverage": 0.3503
   },
   {
    "rank": 416,
    "name": "Frederik Kjettrup",
    "country": "DNK",
-   "pointsAverage": 0.3516
+   "pointsAverage": 0.35
   },
   {
    "rank": 417,
    "name": "Danny Willett",
    "country": "ENG",
-   "pointsAverage": 0.3494
+   "pointsAverage": 0.3493
   },
   {
    "rank": 418,
-   "name": "Ryuichi Oiwa",
-   "country": "JPN",
-   "pointsAverage": 0.3492
+   "name": "Nick Voke",
+   "country": "NZL",
+   "pointsAverage": 0.3463
   },
   {
    "rank": 419,
    "name": "Deon Germishuys",
    "country": "ZAF",
-   "pointsAverage": 0.3486
+   "pointsAverage": 0.3452
   },
   {
    "rank": 420,
-   "name": "Sean Crocker",
-   "country": "USA",
-   "pointsAverage": 0.348
+   "name": "Kieran Vincent",
+   "country": "ZWE",
+   "pointsAverage": 0.3436
   },
   {
    "rank": 421,
-   "name": "Dylan Wu",
+   "name": "Sean Crocker",
    "country": "USA",
-   "pointsAverage": 0.3455
+   "pointsAverage": 0.3431
   },
   {
    "rank": 422,
-   "name": "Tyler Duncan(Jul1989)",
-   "country": "USA",
-   "pointsAverage": 0.3451
+   "name": "Ryuichi Oiwa",
+   "country": "JPN",
+   "pointsAverage": 0.3421
   },
   {
    "rank": 423,
-   "name": "Sarit Suwannarut",
-   "country": "THA",
-   "pointsAverage": 0.3442
+   "name": "Tyler Duncan(Jul1989)",
+   "country": "USA",
+   "pointsAverage": 0.3403
   },
   {
    "rank": 424,
-   "name": "Oliver Bekker",
-   "country": "ZAF",
-   "pointsAverage": 0.3432
+   "name": "Dylan Wu",
+   "country": "USA",
+   "pointsAverage": 0.3391
   },
   {
    "rank": 425,
-   "name": "Kieran Vincent",
-   "country": "ZWE",
-   "pointsAverage": 0.3422
+   "name": "Yuta Ikeda(Dec1985)",
+   "country": "JPN",
+   "pointsAverage": 0.3379
   },
   {
    "rank": 426,
-   "name": "Taiga Semikawa",
-   "country": "JPN",
-   "pointsAverage": 0.3418
+   "name": "Talor Gooch",
+   "country": "USA",
+   "pointsAverage": 0.3367
   },
   {
    "rank": 427,
-   "name": "Tomoyo Ikemura",
+   "name": "Jinichiro Kozuma",
    "country": "JPN",
-   "pointsAverage": 0.3414
+   "pointsAverage": 0.3354
   },
   {
    "rank": 428,
-   "name": "Talor Gooch",
-   "country": "USA",
-   "pointsAverage": 0.3413
-  },
-  {
-   "rank": 429,
-   "name": "Cameron Davis",
-   "country": "AUS",
-   "pointsAverage": 0.3386
-  },
-  {
-   "rank": 430,
-   "name": "Jinichiro Kozuma",
+   "name": "Taiga Semikawa",
    "country": "JPN",
-   "pointsAverage": 0.3384
-  },
-  {
-   "rank": 431,
-   "name": "Jens Dantorp",
-   "country": "SWE",
-   "pointsAverage": 0.3383
-  },
-  {
-   "rank": 432,
-   "name": "David Ravetto",
-   "country": "FRA",
-   "pointsAverage": 0.3362
-  },
-  {
-   "rank": 433,
-   "name": "Kohei Okada",
-   "country": "JPN",
-   "pointsAverage": 0.336
-  },
-  {
-   "rank": 434,
-   "name": "Chris Francoeur",
-   "country": "USA",
    "pointsAverage": 0.3349
   },
   {
+   "rank": 429,
+   "name": "Jens Dantorp",
+   "country": "SWE",
+   "pointsAverage": 0.3327
+  },
+  {
+   "rank": 430,
+   "name": "David Ravetto",
+   "country": "FRA",
+   "pointsAverage": 0.3313
+  },
+  {
+   "rank": 431,
+   "name": "Tomoyo Ikemura",
+   "country": "JPN",
+   "pointsAverage": 0.3311
+  },
+  {
+   "rank": 432,
+   "name": "Kohei Okada",
+   "country": "JPN",
+   "pointsAverage": 0.3301
+  },
+  {
+   "rank": 433,
+   "name": "Chris Francoeur",
+   "country": "USA",
+   "pointsAverage": 0.33
+  },
+  {
+   "rank": 434,
+   "name": "Oliver Bekker",
+   "country": "ZAF",
+   "pointsAverage": 0.3294
+  },
+  {
    "rank": 435,
-   "name": "Seungbin Choi",
-   "country": "KOR",
-   "pointsAverage": 0.3332
+   "name": "Suguru Shimoke",
+   "country": "JPN",
+   "pointsAverage": 0.3289
   },
   {
    "rank": 436,
-   "name": "Suguru Shimoke",
-   "country": "JPN",
-   "pointsAverage": 0.3329
+   "name": "Luke Brown",
+   "country": "ZAF",
+   "pointsAverage": 0.3283
   },
   {
    "rank": 437,
-   "name": "Luke Brown",
-   "country": "ZAF",
-   "pointsAverage": 0.3313
+   "name": "Seungbin Choi",
+   "country": "KOR",
+   "pointsAverage": 0.3275
   },
   {
    "rank": 438,
    "name": "Chris Korte",
    "country": "USA",
-   "pointsAverage": 0.3308
+   "pointsAverage": 0.327
   },
   {
    "rank": 439,
-   "name": "Troy Merritt",
-   "country": "USA",
-   "pointsAverage": 0.3307
+   "name": "Wade Ormsby",
+   "country": "AUS",
+   "pointsAverage": 0.3268
   },
   {
    "rank": 440,
-   "name": "Harry Higgs",
-   "country": "USA",
-   "pointsAverage": 0.3298
+   "name": "Donghyun Moon",
+   "country": "KOR",
+   "pointsAverage": 0.326
   },
   {
    "rank": 441,
-   "name": "Donghyun Moon",
-   "country": "KOR",
-   "pointsAverage": 0.3296
+   "name": "Troy Merritt",
+   "country": "USA",
+   "pointsAverage": 0.3249
   },
   {
    "rank": 442,
-   "name": "Naoyuki Kataoka",
-   "country": "JPN",
-   "pointsAverage": 0.3288
+   "name": "Charlie Nikitas",
+   "country": "USA",
+   "pointsAverage": 0.324
   },
   {
    "rank": 443,
-   "name": "Brandon Robinson-Thompson",
-   "country": "ENG",
-   "pointsAverage": 0.3279
+   "name": "Naoyuki Kataoka",
+   "country": "JPN",
+   "pointsAverage": 0.3231
   },
   {
    "rank": 444,
-   "name": "Charlie Nikitas",
+   "name": "Jordan Gumberg",
    "country": "USA",
-   "pointsAverage": 0.3257
+   "pointsAverage": 0.3224
   },
   {
    "rank": 445,
-   "name": "Andreas Halvorsen",
-   "country": "NOR",
-   "pointsAverage": 0.3254
+   "name": "Bubba Watson",
+   "country": "USA",
+   "pointsAverage": 0.322
   },
   {
    "rank": 446,
-   "name": "Matthew Anderson",
-   "country": "CAN",
-   "pointsAverage": 0.3236
+   "name": "Harry Higgs",
+   "country": "USA",
+   "pointsAverage": 0.3219
   },
   {
    "rank": 447,
-   "name": "Jordan Gumberg",
-   "country": "USA",
-   "pointsAverage": 0.3234
+   "name": "Brandon Robinson-Thompson",
+   "country": "ENG",
+   "pointsAverage": 0.3216
   },
   {
    "rank": 448,
-   "name": "Will Enefer",
-   "country": "ENG",
-   "pointsAverage": 0.3223
+   "name": "Cameron Davis",
+   "country": "AUS",
+   "pointsAverage": 0.3213
   },
   {
    "rank": 449,
-   "name": "Justin Harding",
-   "country": "ZAF",
-   "pointsAverage": 0.3215
+   "name": "Sadom Kaewkanjana",
+   "country": "THA",
+   "pointsAverage": 0.3195
   },
   {
-   "rank": 449,
-   "name": "Carson Bacha",
-   "country": "USA",
-   "pointsAverage": 0.3215
+   "rank": 450,
+   "name": "Andreas Halvorsen",
+   "country": "NOR",
+   "pointsAverage": 0.3191
   },
   {
    "rank": 451,
    "name": "Declan O'Donovan",
    "country": "AUS",
-   "pointsAverage": 0.321
+   "pointsAverage": 0.3188
   },
   {
    "rank": 452,
-   "name": "Sejung Hiramoto",
-   "country": "JPN",
-   "pointsAverage": 0.3199
+   "name": "Matthew Anderson",
+   "country": "CAN",
+   "pointsAverage": 0.3176
   },
   {
    "rank": 453,
-   "name": "Sadom Kaewkanjana",
-   "country": "THA",
-   "pointsAverage": 0.3196
+   "name": "Justin Harding",
+   "country": "ZAF",
+   "pointsAverage": 0.317
   },
   {
    "rank": 454,
-   "name": "Bubba Watson",
+   "name": "Carson Bacha",
    "country": "USA",
-   "pointsAverage": 0.3193
+   "pointsAverage": 0.3152
   },
   {
    "rank": 455,
-   "name": "Sarut Vongchaisit",
-   "country": "THA",
-   "pointsAverage": 0.3165
+   "name": "Ryutaro Nagano",
+   "country": "JPN",
+   "pointsAverage": 0.3144
   },
   {
    "rank": 456,
-   "name": "Yuta Ikeda(Dec1985)",
+   "name": "Sejung Hiramoto",
    "country": "JPN",
-   "pointsAverage": 0.3142
+   "pointsAverage": 0.3138
   },
   {
    "rank": 457,
-   "name": "Ryutaro Nagano",
-   "country": "JPN",
-   "pointsAverage": 0.3141
+   "name": "Sarut Vongchaisit",
+   "country": "THA",
+   "pointsAverage": 0.3122
   },
   {
    "rank": 458,
-   "name": "Wade Ormsby",
-   "country": "AUS",
-   "pointsAverage": 0.314
+   "name": "Will Enefer",
+   "country": "ENG",
+   "pointsAverage": 0.3107
   },
   {
    "rank": 459,
    "name": "Jack Lundin",
    "country": "USA",
-   "pointsAverage": 0.3136
+   "pointsAverage": 0.3094
   },
   {
    "rank": 460,
    "name": "Bronson Burgoon",
    "country": "USA",
-   "pointsAverage": 0.3115
+   "pointsAverage": 0.3057
   },
   {
    "rank": 461,
-   "name": "Christo Lamprecht",
-   "country": "ZAF",
-   "pointsAverage": 0.3081
+   "name": "Michael Stewart",
+   "country": "SCO",
+   "pointsAverage": 0.3036
   },
   {
    "rank": 462,
-   "name": "Fabrizio Zanotti",
-   "country": "PRY",
-   "pointsAverage": 0.3051
+   "name": "Rattanon Wannasrichan",
+   "country": "THA",
+   "pointsAverage": 0.3009
   },
   {
    "rank": 463,
-   "name": "Michael Stewart",
-   "country": "SCO",
-   "pointsAverage": 0.3043
+   "name": "Fabrizio Zanotti",
+   "country": "PRY",
+   "pointsAverage": 0.2988
   },
   {
    "rank": 464,
-   "name": "Marc Warren",
-   "country": "SCO",
-   "pointsAverage": 0.3037
+   "name": "Christo Lamprecht",
+   "country": "ZAF",
+   "pointsAverage": 0.2972
   },
   {
    "rank": 465,
-   "name": "Justin Suh",
+   "name": "Peter Malnati",
    "country": "USA",
-   "pointsAverage": 0.302
+   "pointsAverage": 0.2971
   },
   {
    "rank": 466,
-   "name": "Andrea Pavan",
-   "country": "ITA",
-   "pointsAverage": 0.3018
+   "name": "Jeongwoo Ham",
+   "country": "KOR",
+   "pointsAverage": 0.2957
   },
   {
    "rank": 467,
-   "name": "Peter Malnati",
+   "name": "Justin Suh",
    "country": "USA",
-   "pointsAverage": 0.3008
+   "pointsAverage": 0.2943
   },
   {
    "rank": 468,
-   "name": "Jason Scrivener",
-   "country": "AUS",
-   "pointsAverage": 0.3003
+   "name": "Jaehyun Jung",
+   "country": "KOR",
+   "pointsAverage": 0.2942
   },
   {
-   "rank": 468,
-   "name": "Rattanon Wannasrichan",
-   "country": "THA",
-   "pointsAverage": 0.3003
+   "rank": 469,
+   "name": "Marc Warren",
+   "country": "SCO",
+   "pointsAverage": 0.2941
   },
   {
    "rank": 470,
-   "name": "Jeongwoo Ham",
-   "country": "KOR",
-   "pointsAverage": 0.2995
+   "name": "Ben Schmidt",
+   "country": "ENG",
+   "pointsAverage": 0.2935
   },
   {
    "rank": 471,
-   "name": "Cameron Champ",
-   "country": "USA",
-   "pointsAverage": 0.298
+   "name": "Andrea Pavan",
+   "country": "ITA",
+   "pointsAverage": 0.2931
   },
   {
    "rank": 472,
-   "name": "Alejandro Tosti",
-   "country": "ARG",
-   "pointsAverage": 0.2978
+   "name": "Taiki Yoshida",
+   "country": "JPN",
+   "pointsAverage": 0.2919
   },
   {
    "rank": 473,
-   "name": "Jaehyun Jung",
-   "country": "KOR",
-   "pointsAverage": 0.2951
+   "name": "Cameron Champ",
+   "country": "USA",
+   "pointsAverage": 0.2906
   },
   {
    "rank": 474,
    "name": "Patton Kizzire",
    "country": "USA",
-   "pointsAverage": 0.2941
+   "pointsAverage": 0.2899
   },
   {
    "rank": 475,
-   "name": "Taiki Yoshida",
-   "country": "JPN",
-   "pointsAverage": 0.2935
+   "name": "Alejandro Tosti",
+   "country": "ARG",
+   "pointsAverage": 0.2896
   },
   {
    "rank": 476,
-   "name": "Will Chandler",
+   "name": "Aaron Wise",
    "country": "USA",
-   "pointsAverage": 0.2927
+   "pointsAverage": 0.2889
   },
   {
    "rank": 477,
-   "name": "Aaron Wise",
+   "name": "Will Chandler",
    "country": "USA",
-   "pointsAverage": 0.2924
-  },
-  {
-   "rank": 478,
-   "name": "Ben Martin",
-   "country": "USA",
-   "pointsAverage": 0.2893
+   "pointsAverage": 0.286
   },
   {
    "rank": 478,
    "name": "Jackson Van Paris",
    "country": "USA",
-   "pointsAverage": 0.2893
+   "pointsAverage": 0.2857
+  },
+  {
+   "rank": 479,
+   "name": "Ben Martin",
+   "country": "USA",
+   "pointsAverage": 0.2853
   },
   {
    "rank": 480,
    "name": "Roger Sloan",
    "country": "CAN",
-   "pointsAverage": 0.2889
+   "pointsAverage": 0.2839
   },
   {
    "rank": 481,
    "name": "Filip Mruzek",
    "country": "CZE",
-   "pointsAverage": 0.2883
+   "pointsAverage": 0.2836
   },
   {
    "rank": 482,
-   "name": "David Horsey",
-   "country": "ENG",
-   "pointsAverage": 0.288
+   "name": "Jason Scrivener",
+   "country": "AUS",
+   "pointsAverage": 0.2834
   },
   {
    "rank": 483,
-   "name": "Niklas Lemke",
-   "country": "SWE",
-   "pointsAverage": 0.2871
+   "name": "David Horsey",
+   "country": "ENG",
+   "pointsAverage": 0.2828
   },
   {
    "rank": 484,
    "name": "Anton Albers",
    "country": "DEU",
-   "pointsAverage": 0.2868
+   "pointsAverage": 0.2824
   },
   {
    "rank": 485,
-   "name": "Kevin Dougherty",
-   "country": "USA",
-   "pointsAverage": 0.2851
+   "name": "Niklas Lemke",
+   "country": "SWE",
+   "pointsAverage": 0.282
   },
   {
    "rank": 486,
    "name": "Kaito Onishi",
    "country": "JPN",
-   "pointsAverage": 0.2832
+   "pointsAverage": 0.2812
+  },
+  {
+   "rank": 487,
+   "name": "Matteo Cristoni",
+   "country": "ITA",
+   "pointsAverage": 0.279
   },
   {
    "rank": 487,
    "name": "Phichaksn Maichon",
    "country": "THA",
-   "pointsAverage": 0.2819
-  },
-  {
-   "rank": 488,
-   "name": "James Morrison",
-   "country": "ENG",
-   "pointsAverage": 0.2815
+   "pointsAverage": 0.279
   },
   {
    "rank": 489,
-   "name": "Mahanth Chirravuri",
+   "name": "Kevin Dougherty",
    "country": "USA",
-   "pointsAverage": 0.2813
+   "pointsAverage": 0.2783
   },
   {
    "rank": 490,
-   "name": "Matteo Cristoni",
-   "country": "ITA",
-   "pointsAverage": 0.281
+   "name": "Mahanth Chirravuri",
+   "country": "USA",
+   "pointsAverage": 0.2782
   },
   {
    "rank": 491,
-   "name": "Fabian Gomez",
-   "country": "ARG",
-   "pointsAverage": 0.2808
+   "name": "James Morrison",
+   "country": "ENG",
+   "pointsAverage": 0.2761
   },
   {
    "rank": 492,
-   "name": "Riley Lewis",
-   "country": "USA",
-   "pointsAverage": 0.2795
+   "name": "Fabian Gomez",
+   "country": "ARG",
+   "pointsAverage": 0.2757
   },
   {
    "rank": 493,
-   "name": "Hanmil Jung",
-   "country": "KOR",
-   "pointsAverage": 0.2786
+   "name": "Riley Lewis",
+   "country": "USA",
+   "pointsAverage": 0.2755
   },
   {
    "rank": 494,
-   "name": "Hayden Buckley",
-   "country": "USA",
-   "pointsAverage": 0.2785
+   "name": "Hanmil Jung",
+   "country": "KOR",
+   "pointsAverage": 0.2752
   },
   {
    "rank": 495,
    "name": "Andrew Kozan",
    "country": "USA",
-   "pointsAverage": 0.2782
-  },
-  {
-   "rank": 496,
-   "name": "Eunshin Park",
-   "country": "KOR",
-   "pointsAverage": 0.2777
-  },
-  {
-   "rank": 497,
-   "name": "Richie Ramsay",
-   "country": "SCO",
-   "pointsAverage": 0.2768
-  },
-  {
-   "rank": 498,
-   "name": "Zach Johnson",
-   "country": "USA",
-   "pointsAverage": 0.2756
-  },
-  {
-   "rank": 499,
-   "name": "Stuart MacDonald",
-   "country": "CAN",
    "pointsAverage": 0.2744
   },
   {
+   "rank": 495,
+   "name": "Eunshin Park",
+   "country": "KOR",
+   "pointsAverage": 0.2744
+  },
+  {
+   "rank": 497,
+   "name": "Hayden Buckley",
+   "country": "USA",
+   "pointsAverage": 0.2735
+  },
+  {
+   "rank": 498,
+   "name": "Poom Saksansin",
+   "country": "THA",
+   "pointsAverage": 0.2702
+  },
+  {
+   "rank": 499,
+   "name": "Richie Ramsay",
+   "country": "SCO",
+   "pointsAverage": 0.2697
+  },
+  {
    "rank": 500,
-   "name": "Ben Schmidt",
-   "country": "ENG",
-   "pointsAverage": 0.2732
+   "name": "Chad Sewell",
+   "country": "USA",
+   "pointsAverage": 0.2696
   }
  ]
 }

@@ -1,1344 +1,1344 @@
 {
  "tour": "lpga",
- "fetchedAt": "2026-12-01T00:57:37.533Z",
+ "fetchedAt": "2026-12-08T01:13:36.475Z",
  "method": "results-derived",
  "players": [
   {
    "name": "Nelly Korda",
-   "skill": 2.424,
+   "skill": 2.416,
    "rounds": 132,
    "rank": 1
   },
   {
    "name": "Jeeno Thitikul",
-   "skill": 2.368,
+   "skill": 2.36,
    "rounds": 143,
    "rank": 2
   },
   {
    "name": "Miyu Yamashita",
-   "skill": 2.106,
+   "skill": 2.099,
    "rounds": 174,
    "rank": 3
   },
   {
    "name": "Haeran Ryu",
-   "skill": 1.939,
+   "skill": 1.932,
    "rounds": 147,
    "rank": 4
   },
   {
    "name": "Hye-Jin Choi",
-   "skill": 1.864,
+   "skill": 1.857,
    "rounds": 175,
    "rank": 5
   },
   {
    "name": "Ruoning Yin",
-   "skill": 1.802,
+   "skill": 1.794,
    "rounds": 125,
    "rank": 6
   },
   {
    "name": "Hyo Joo Kim",
-   "skill": 1.607,
+   "skill": 1.6,
    "rounds": 125,
    "rank": 7
   },
   {
    "name": "Sei Young Kim",
-   "skill": 1.549,
+   "skill": 1.542,
    "rounds": 139,
    "rank": 8
   },
   {
    "name": "A Lim Kim",
-   "skill": 1.545,
+   "skill": 1.538,
    "rounds": 160,
    "rank": 9
   },
   {
    "name": "Charley Hull",
-   "skill": 1.511,
+   "skill": 1.503,
    "rounds": 112,
    "rank": 10
   },
   {
    "name": "Aki Iwai",
-   "skill": 1.408,
+   "skill": 1.402,
    "rounds": 179,
    "rank": 11
   },
   {
    "name": "Lottie Woad",
-   "skill": 1.407,
+   "skill": 1.4,
    "rounds": 120,
    "rank": 12
   },
   {
    "name": "Nasa Hataoka",
-   "skill": 1.381,
+   "skill": 1.375,
    "rounds": 148,
    "rank": 13
   },
   {
    "name": "Gaby López",
-   "skill": 1.354,
+   "skill": 1.348,
    "rounds": 142,
    "rank": 14
   },
   {
    "name": "Ina Yoon",
-   "skill": 1.339,
+   "skill": 1.333,
    "rounds": 147,
    "rank": 15
   },
   {
    "name": "Somi Lee",
-   "skill": 1.201,
+   "skill": 1.195,
    "rounds": 161,
    "rank": 16
   },
   {
    "name": "Auston Kim",
-   "skill": 1.187,
+   "skill": 1.181,
    "rounds": 136,
    "rank": 17
   },
   {
    "name": "Alison Lee",
-   "skill": 1.162,
+   "skill": 1.154,
    "rounds": 52,
    "rank": 18
   },
   {
    "name": "Jin Hee Im",
-   "skill": 1.135,
+   "skill": 1.13,
    "rounds": 180,
    "rank": 19
   },
   {
    "name": "Yuna Araki",
-   "skill": 1.066,
+   "skill": 1.052,
    "rounds": 12,
    "rank": 20
   },
   {
    "name": "Lauren Coughlin",
-   "skill": 1.022,
+   "skill": 1.016,
    "rounds": 137,
    "rank": 21
   },
   {
    "name": "Brooke Henderson",
-   "skill": 1.006,
+   "skill": 1,
    "rounds": 138,
    "rank": 22
   },
   {
    "name": "Pajaree Anannarukarn",
-   "skill": 0.989,
+   "skill": 0.983,
    "rounds": 175,
    "rank": 23
   },
   {
    "name": "Shiho Kuwaki",
-   "skill": 0.983,
+   "skill": 0.973,
    "rounds": 30,
    "rank": 24
   },
   {
    "name": "Allisen Corpuz",
-   "skill": 0.963,
+   "skill": 0.957,
    "rounds": 154,
    "rank": 25
   },
   {
    "name": "Hannah Green",
-   "skill": 0.954,
+   "skill": 0.947,
    "rounds": 126,
    "rank": 26
   },
   {
    "name": "Carlota Ciganda",
-   "skill": 0.922,
+   "skill": 0.916,
    "rounds": 126,
    "rank": 27
   },
   {
    "name": "Rio Takeda",
-   "skill": 0.915,
+   "skill": 0.909,
    "rounds": 192,
    "rank": 28
   },
   {
    "name": "Yuri Yoshida",
-   "skill": 0.91,
+   "skill": 0.905,
    "rounds": 161,
    "rank": 29
   },
   {
    "name": "Esther Henseleit",
-   "skill": 0.909,
+   "skill": 0.903,
    "rounds": 152,
    "rank": 30
   },
   {
    "name": "Lydia Ko",
-   "skill": 0.874,
+   "skill": 0.868,
    "rounds": 116,
    "rank": 31
   },
   {
    "name": "Ariya Jutanugarn",
-   "skill": 0.862,
+   "skill": 0.856,
    "rounds": 103,
    "rank": 32
   },
   {
    "name": "Erika Hara",
-   "skill": 0.851,
+   "skill": 0.845,
    "rounds": 86,
    "rank": 33
   },
   {
    "name": "Yan Liu",
-   "skill": 0.842,
+   "skill": 0.836,
    "rounds": 146,
    "rank": 34
   },
   {
    "name": "Jennifer Kupcho",
-   "skill": 0.798,
+   "skill": 0.792,
    "rounds": 142,
    "rank": 35
   },
   {
    "name": "Mao Saigo",
-   "skill": 0.793,
+   "skill": 0.787,
    "rounds": 140,
    "rank": 36
   },
   {
    "name": "Shuri Sakuma",
-   "skill": 0.79,
+   "skill": 0.78,
    "rounds": 19,
    "rank": 37
   },
   {
    "name": "Chizzy Iwai",
-   "skill": 0.781,
+   "skill": 0.776,
    "rounds": 175,
    "rank": 38
   },
   {
    "name": "Andrea Lee",
-   "skill": 0.777,
+   "skill": 0.771,
    "rounds": 147,
    "rank": 39
   },
   {
    "name": "Amy Yang",
-   "skill": 0.733,
+   "skill": 0.727,
    "rounds": 125,
    "rank": 40
   },
   {
    "name": "Grace Kim",
-   "skill": 0.72,
+   "skill": 0.714,
    "rounds": 150,
    "rank": 41
   },
   {
    "name": "Minami Katsu",
-   "skill": 0.709,
+   "skill": 0.703,
    "rounds": 186,
    "rank": 42
   },
   {
    "name": "Nanna Koerstz Madsen",
-   "skill": 0.709,
+   "skill": 0.703,
    "rounds": 139,
    "rank": 43
   },
   {
    "name": "Youmin Hwang",
-   "skill": 0.703,
+   "skill": 0.697,
    "rounds": 95,
    "rank": 44
   },
   {
    "name": "Rose Zhang",
-   "skill": 0.693,
+   "skill": 0.687,
    "rounds": 103,
    "rank": 45
   },
   {
    "name": "Lindy Duncan",
-   "skill": 0.691,
+   "skill": 0.685,
    "rounds": 163,
    "rank": 46
   },
   {
    "name": "Ayaka Furue",
-   "skill": 0.676,
+   "skill": 0.67,
    "rounds": 162,
    "rank": 47
   },
   {
    "name": "Arpichaya Yubol",
-   "skill": 0.669,
+   "skill": 0.663,
    "rounds": 137,
    "rank": 48
   },
   {
    "name": "Celine Boutier",
-   "skill": 0.666,
+   "skill": 0.661,
    "rounds": 165,
    "rank": 49
   },
   {
    "name": "Patty Tavatanakit",
-   "skill": 0.644,
+   "skill": 0.638,
    "rounds": 129,
    "rank": 50
   },
   {
-   "name": "Aphrodite Deng",
-   "skill": 0.644,
-   "rounds": 21,
+   "name": "Maja Stark",
+   "skill": 0.635,
+   "rounds": 120,
    "rank": 51
   },
   {
-   "name": "Maja Stark",
-   "skill": 0.641,
-   "rounds": 120,
+   "name": "Aphrodite Deng",
+   "skill": 0.634,
+   "rounds": 21,
    "rank": 52
   },
   {
    "name": "Karis Davidson",
-   "skill": 0.595,
+   "skill": 0.589,
    "rounds": 135,
    "rank": 53
   },
   {
    "name": "Asterisk Talley",
-   "skill": 0.551,
+   "skill": 0.542,
    "rounds": 24,
    "rank": 54
   },
   {
-   "name": "Minsol Kim",
-   "skill": 0.51,
-   "rounds": 9,
+   "name": "Jenny Bae",
+   "skill": 0.504,
+   "rounds": 152,
    "rank": 55
   },
   {
-   "name": "Jenny Bae",
-   "skill": 0.509,
-   "rounds": 152,
+   "name": "Minsol Kim",
+   "skill": 0.499,
+   "rounds": 9,
    "rank": 56
   },
   {
    "name": "Sophia Schubert",
-   "skill": 0.465,
+   "skill": 0.46,
    "rounds": 58,
    "rank": 57
   },
   {
    "name": "In Gee Chun",
-   "skill": 0.462,
+   "skill": 0.457,
    "rounds": 112,
    "rank": 58
   },
   {
-   "name": "Sora Kamiya",
-   "skill": 0.462,
-   "rounds": 16,
+   "name": "Julia López Ramirez",
+   "skill": 0.454,
+   "rounds": 151,
    "rank": 59
   },
   {
-   "name": "Diksha Dagar",
-   "skill": 0.461,
-   "rounds": 15,
+   "name": "Sora Kamiya",
+   "skill": 0.452,
+   "rounds": 16,
    "rank": 60
   },
   {
-   "name": "Julia López Ramirez",
-   "skill": 0.46,
-   "rounds": 151,
+   "name": "Diksha Dagar",
+   "skill": 0.451,
+   "rounds": 15,
    "rank": 61
   },
   {
-   "name": "Kana Nagai",
-   "skill": 0.452,
-   "rounds": 8,
+   "name": "Sarah Schmelzel",
+   "skill": 0.445,
+   "rounds": 81,
    "rank": 62
   },
   {
-   "name": "Sarah Schmelzel",
-   "skill": 0.452,
-   "rounds": 81,
+   "name": "Kana Nagai",
+   "skill": 0.441,
+   "rounds": 8,
    "rank": 63
   },
   {
-   "name": "Hyunjo Yoo",
-   "skill": 0.432,
-   "rounds": 17,
+   "name": "Nataliya Guseva",
+   "skill": 0.423,
+   "rounds": 170,
    "rank": 64
   },
   {
-   "name": "Nataliya Guseva",
-   "skill": 0.428,
-   "rounds": 170,
+   "name": "Hyunjo Yoo",
+   "skill": 0.423,
+   "rounds": 17,
    "rank": 65
   },
   {
    "name": "Narin An",
-   "skill": 0.392,
+   "skill": 0.386,
    "rounds": 113,
    "rank": 66
   },
   {
    "name": "Achiraya Sriwong",
-   "skill": 0.385,
+   "skill": 0.374,
    "rounds": 8,
    "rank": 67
   },
   {
    "name": "Lucy Li",
-   "skill": 0.377,
+   "skill": 0.371,
    "rounds": 147,
    "rank": 68
   },
   {
    "name": "Megan Khang",
-   "skill": 0.355,
+   "skill": 0.349,
    "rounds": 119,
    "rank": 69
   },
   {
    "name": "Nastasia Nadaud",
-   "skill": 0.337,
+   "skill": 0.331,
    "rounds": 67,
    "rank": 70
   },
   {
    "name": "Linn Grant",
-   "skill": 0.326,
+   "skill": 0.321,
    "rounds": 120,
    "rank": 71
   },
   {
    "name": "Maria José Marin",
-   "skill": 0.324,
+   "skill": 0.316,
    "rounds": 24,
    "rank": 72
   },
   {
    "name": "Jodi Ewart Shadoff",
-   "skill": 0.318,
+   "skill": 0.314,
    "rounds": 106,
    "rank": 73
   },
   {
    "name": "Dongeun Lee",
-   "skill": 0.316,
+   "skill": 0.31,
    "rounds": 42,
    "rank": 74
   },
   {
    "name": "Yujie Liu",
-   "skill": 0.307,
+   "skill": 0.299,
    "rounds": 16,
    "rank": 75
   },
   {
-   "name": "Ying Xu",
-   "skill": 0.299,
-   "rounds": 8,
+   "name": "Yealimi Noh",
+   "skill": 0.289,
+   "rounds": 128,
    "rank": 76
   },
   {
-   "name": "Yealimi Noh",
-   "skill": 0.295,
-   "rounds": 128,
+   "name": "Ying Xu",
+   "skill": 0.289,
+   "rounds": 8,
    "rank": 77
   },
   {
    "name": "Anna Huang",
-   "skill": 0.294,
+   "skill": 0.287,
    "rounds": 31,
    "rank": 78
   },
   {
    "name": "Casandra Alexander",
-   "skill": 0.285,
+   "skill": 0.278,
    "rounds": 27,
    "rank": 79
   },
   {
    "name": "Cassie Porter",
-   "skill": 0.273,
+   "skill": 0.268,
    "rounds": 147,
    "rank": 80
   },
   {
    "name": "Chia Yen Wu",
-   "skill": 0.264,
+   "skill": 0.255,
    "rounds": 11,
    "rank": 81
   },
   {
    "name": "Minji Kang",
-   "skill": 0.251,
+   "skill": 0.245,
    "rounds": 81,
    "rank": 82
   },
   {
    "name": "Chanettee Wannasaen",
-   "skill": 0.248,
+   "skill": 0.243,
    "rounds": 149,
    "rank": 83
   },
   {
    "name": "Leona Maguire",
-   "skill": 0.234,
+   "skill": 0.229,
    "rounds": 151,
    "rank": 84
   },
   {
    "name": "Shannon Tan",
-   "skill": 0.225,
+   "skill": 0.218,
    "rounds": 38,
    "rank": 85
   },
   {
    "name": "Pia Babnik",
-   "skill": 0.214,
+   "skill": 0.206,
    "rounds": 14,
    "rank": 86
   },
   {
    "name": "Jin Young Ko",
-   "skill": 0.197,
+   "skill": 0.191,
    "rounds": 125,
    "rank": 87
   },
   {
    "name": "Soo Bin Joo",
-   "skill": 0.171,
+   "skill": 0.166,
    "rounds": 127,
    "rank": 88
   },
   {
    "name": "Anna Nordqvist",
-   "skill": 0.17,
+   "skill": 0.165,
    "rounds": 102,
    "rank": 89
   },
   {
    "name": "Ruixin Liu",
-   "skill": 0.169,
+   "skill": 0.164,
    "rounds": 78,
    "rank": 90
   },
   {
    "name": "Farah O'Keefe",
-   "skill": 0.157,
+   "skill": 0.15,
    "rounds": 17,
    "rank": 91
   },
   {
    "name": "Fuka Suga",
-   "skill": 0.149,
+   "skill": 0.141,
    "rounds": 9,
    "rank": 92
   },
   {
    "name": "Pauline Roussin-Bouchard",
-   "skill": 0.144,
+   "skill": 0.14,
    "rounds": 131,
    "rank": 93
   },
   {
-   "name": "Paula Martin Sampedro",
-   "skill": 0.124,
-   "rounds": 17,
+   "name": "Minjee Lee",
+   "skill": 0.117,
+   "rounds": 123,
    "rank": 94
   },
   {
-   "name": "Mitsuki Kobayashi",
-   "skill": 0.123,
-   "rounds": 7,
+   "name": "Paula Martin Sampedro",
+   "skill": 0.117,
+   "rounds": 17,
    "rank": 95
   },
   {
-   "name": "Minjee Lee",
-   "skill": 0.122,
-   "rounds": 123,
+   "name": "Mitsuki Kobayashi",
+   "skill": 0.114,
+   "rounds": 7,
    "rank": 96
   },
   {
    "name": "Shina Kanazawa",
-   "skill": 0.116,
+   "skill": 0.108,
    "rounds": 7,
    "rank": 97
   },
   {
    "name": "Robyn Choi",
-   "skill": 0.109,
+   "skill": 0.104,
    "rounds": 149,
    "rank": 98
   },
   {
    "name": "Aditi Ashok",
-   "skill": 0.105,
+   "skill": 0.101,
    "rounds": 120,
    "rank": 99
   },
   {
    "name": "Yui Kawamoto",
-   "skill": 0.104,
+   "skill": 0.097,
    "rounds": 14,
    "rank": 100
   },
   {
    "name": "Manon De Roey",
-   "skill": 0.1,
+   "skill": 0.095,
    "rounds": 147,
    "rank": 101
   },
   {
    "name": "Brooke Matthews",
-   "skill": 0.099,
+   "skill": 0.094,
    "rounds": 123,
    "rank": 102
   },
   {
-   "name": "Kano Nakamura",
-   "skill": 0.099,
-   "rounds": 7,
+   "name": "Yuna Nishimura",
+   "skill": 0.093,
+   "rounds": 94,
    "rank": 103
   },
   {
-   "name": "Yuna Nishimura",
-   "skill": 0.098,
-   "rounds": 94,
+   "name": "Jiyai Shin",
+   "skill": 0.091,
+   "rounds": 15,
    "rank": 104
   },
   {
-   "name": "Jiyai Shin",
-   "skill": 0.098,
-   "rounds": 15,
+   "name": "Kano Nakamura",
+   "skill": 0.091,
+   "rounds": 7,
    "rank": 105
   },
   {
    "name": "Yuli Shi",
-   "skill": 0.08,
+   "skill": 0.073,
    "rounds": 6,
    "rank": 106
   },
   {
    "name": "Sayaka Takahashi",
-   "skill": 0.068,
+   "skill": 0.061,
    "rounds": 11,
    "rank": 107
   },
   {
    "name": "Nicole Broch Estrup",
-   "skill": 0.048,
+   "skill": 0.043,
    "rounds": 23,
    "rank": 108
   },
   {
    "name": "Jenny Shin",
-   "skill": 0.046,
+   "skill": 0.041,
    "rounds": 136,
    "rank": 109
   },
   {
    "name": "Dewi Weber",
-   "skill": 0.038,
+   "skill": 0.034,
    "rounds": 133,
    "rank": 110
   },
   {
    "name": "Sakura Koiwai",
-   "skill": 0.025,
+   "skill": 0.018,
    "rounds": 12,
    "rank": 111
   },
   {
    "name": "Mi Hyang Lee",
-   "skill": 0.021,
+   "skill": 0.016,
    "rounds": 150,
    "rank": 112
   },
   {
    "name": "Peiyun Chien",
-   "skill": 0.02,
+   "skill": 0.016,
    "rounds": 85,
    "rank": 113
   },
   {
    "name": "Yunseo Yang",
-   "skill": 0.011,
+   "skill": 0.004,
    "rounds": 12,
    "rank": 114
   },
   {
    "name": "Michelle Zhang",
-   "skill": 0.001,
+   "skill": -0.004,
    "rounds": 31,
    "rank": 115
   },
   {
    "name": "Angel Yin",
-   "skill": -0.003,
+   "skill": -0.007,
    "rounds": 122,
    "rank": 116
   },
   {
    "name": "Carolina Melgrati",
-   "skill": -0.012,
+   "skill": -0.017,
    "rounds": 41,
    "rank": 117
   },
   {
    "name": "Lexi Thompson",
-   "skill": -0.012,
+   "skill": -0.017,
    "rounds": 54,
    "rank": 118
   },
   {
    "name": "Pornanong Phatlum",
-   "skill": -0.021,
+   "skill": -0.026,
    "rounds": 84,
    "rank": 119
   },
   {
    "name": "Amelia Garvey",
-   "skill": -0.028,
+   "skill": -0.034,
    "rounds": 14,
    "rank": 120
   },
   {
    "name": "Ana Belac",
-   "skill": -0.032,
+   "skill": -0.037,
    "rounds": 85,
    "rank": 121
   },
   {
    "name": "Laney Frye",
-   "skill": -0.034,
+   "skill": -0.039,
    "rounds": 35,
    "rank": 122
   },
   {
    "name": "Jing Yan",
-   "skill": -0.046,
+   "skill": -0.051,
    "rounds": 99,
    "rank": 123
   },
   {
-   "name": "Sara Kouskova",
-   "skill": -0.058,
-   "rounds": 18,
+   "name": "Gemma Dryburgh",
+   "skill": -0.064,
+   "rounds": 124,
    "rank": 124
   },
   {
-   "name": "Gemma Dryburgh",
-   "skill": -0.059,
-   "rounds": 124,
+   "name": "Weiwei Zhang",
+   "skill": -0.064,
+   "rounds": 123,
    "rank": 125
   },
   {
-   "name": "Weiwei Zhang",
-   "skill": -0.059,
-   "rounds": 123,
+   "name": "Sara Kouskova",
+   "skill": -0.064,
+   "rounds": 18,
    "rank": 126
   },
   {
    "name": "Jiwon Jeon",
-   "skill": -0.063,
+   "skill": -0.068,
    "rounds": 82,
    "rank": 127
   },
   {
    "name": "Yuka Yasuda",
-   "skill": -0.067,
+   "skill": -0.074,
    "rounds": 7,
    "rank": 128
   },
   {
    "name": "Shiyuan Zhou",
-   "skill": -0.073,
+   "skill": -0.078,
    "rounds": 13,
    "rank": 129
   },
   {
    "name": "Ashleigh Buhai",
-   "skill": -0.08,
+   "skill": -0.084,
    "rounds": 105,
    "rank": 130
   },
   {
    "name": "Kristen Gillman",
-   "skill": -0.087,
+   "skill": -0.092,
    "rounds": 74,
    "rank": 131
   },
   {
    "name": "Suvichaya Vinijchaitham",
-   "skill": -0.093,
+   "skill": -0.098,
    "rounds": 49,
    "rank": 132
   },
   {
    "name": "Eri Okayama",
-   "skill": -0.1,
+   "skill": -0.107,
    "rounds": 8,
    "rank": 133
   },
   {
    "name": "Ryann O'Toole",
-   "skill": -0.108,
+   "skill": -0.113,
    "rounds": 84,
    "rank": 134
   },
   {
    "name": "Amanda Doherty",
-   "skill": -0.11,
+   "skill": -0.115,
    "rounds": 85,
    "rank": 135
   },
   {
    "name": "Aihi Takano",
-   "skill": -0.128,
+   "skill": -0.135,
    "rounds": 7,
    "rank": 136
   },
   {
-   "name": "Kajsa Arwefjäll",
-   "skill": -0.14,
-   "rounds": 17,
+   "name": "Gina Kim",
+   "skill": -0.145,
+   "rounds": 55,
    "rank": 137
   },
   {
-   "name": "Gina Kim",
-   "skill": -0.141,
-   "rounds": 55,
+   "name": "Kajsa Arwefjäll",
+   "skill": -0.145,
+   "rounds": 17,
    "rank": 138
   },
   {
    "name": "Xiyu Janet Lin",
-   "skill": -0.141,
+   "skill": -0.148,
    "rounds": 6,
    "rank": 139
   },
   {
    "name": "Mirabel Ting",
-   "skill": -0.143,
+   "skill": -0.148,
    "rounds": 13,
    "rank": 140
   },
   {
    "name": "Kiara Romero",
-   "skill": -0.146,
+   "skill": -0.151,
    "rounds": 33,
    "rank": 141
   },
   {
    "name": "Chiara Tamburlini",
-   "skill": -0.164,
+   "skill": -0.168,
    "rounds": 66,
    "rank": 142
   },
   {
    "name": "Chella Choi",
-   "skill": -0.166,
+   "skill": -0.171,
    "rounds": 51,
    "rank": 143
   },
   {
    "name": "Wei-Ling Hsu",
-   "skill": -0.171,
+   "skill": -0.175,
    "rounds": 137,
    "rank": 144
   },
   {
    "name": "Bianca Pagdanganan",
-   "skill": -0.182,
+   "skill": -0.186,
    "rounds": 52,
    "rank": 145
   },
   {
    "name": "MinYoung Lee",
-   "skill": -0.183,
+   "skill": -0.188,
    "rounds": 7,
    "rank": 146
   },
   {
    "name": "Cara Gainer",
-   "skill": -0.185,
+   "skill": -0.19,
    "rounds": 17,
    "rank": 147
   },
   {
    "name": "Yu Liu",
-   "skill": -0.211,
+   "skill": -0.215,
    "rounds": 112,
    "rank": 148
   },
   {
    "name": "Carla Tejedo Mulet",
-   "skill": -0.215,
+   "skill": -0.219,
    "rounds": 58,
    "rank": 149
   },
   {
    "name": "Yana Wilson",
-   "skill": -0.218,
+   "skill": -0.223,
    "rounds": 73,
    "rank": 150
   },
   {
    "name": "Elizabeth Szokol",
-   "skill": -0.227,
+   "skill": -0.231,
    "rounds": 47,
    "rank": 151
   },
   {
    "name": "Saki Baba",
-   "skill": -0.244,
+   "skill": -0.248,
    "rounds": 112,
    "rank": 152
   },
   {
    "name": "Jasmine Suwannapura",
-   "skill": -0.28,
+   "skill": -0.284,
    "rounds": 97,
    "rank": 153
   },
   {
    "name": "Melanie Green",
-   "skill": -0.281,
+   "skill": -0.286,
    "rounds": 69,
    "rank": 154
   },
   {
    "name": "Mary Liu",
-   "skill": -0.282,
+   "skill": -0.286,
    "rounds": 124,
    "rank": 155
   },
   {
    "name": "Lisa Pettersson",
-   "skill": -0.288,
+   "skill": -0.292,
    "rounds": 12,
    "rank": 156
   },
   {
    "name": "Erica Shepherd",
-   "skill": -0.319,
+   "skill": -0.323,
    "rounds": 10,
    "rank": 157
   },
   {
    "name": "Jessica Porvasnik",
-   "skill": -0.319,
+   "skill": -0.323,
    "rounds": 66,
    "rank": 158
   },
   {
    "name": "Lizette Salas",
-   "skill": -0.32,
+   "skill": -0.324,
    "rounds": 24,
    "rank": 159
   },
   {
    "name": "Miranda Wang",
-   "skill": -0.321,
+   "skill": -0.325,
    "rounds": 83,
    "rank": 160
   },
   {
    "name": "Frida Kinhult",
-   "skill": -0.321,
+   "skill": -0.325,
    "rounds": 93,
    "rank": 161
   },
   {
    "name": "Amari Avery",
-   "skill": -0.324,
+   "skill": -0.328,
    "rounds": 9,
    "rank": 162
   },
   {
    "name": "Alice Hewson",
-   "skill": -0.329,
+   "skill": -0.333,
    "rounds": 20,
    "rank": 163
   },
   {
    "name": "Perrine Delacour",
-   "skill": -0.332,
+   "skill": -0.336,
    "rounds": 102,
    "rank": 164
   },
   {
    "name": "Emily Kristine Pedersen",
-   "skill": -0.349,
+   "skill": -0.353,
    "rounds": 84,
    "rank": 165
   },
   {
    "name": "Olivia Cowan",
-   "skill": -0.356,
+   "skill": -0.36,
    "rounds": 73,
    "rank": 166
   },
   {
    "name": "Azahara Munoz",
-   "skill": -0.368,
+   "skill": -0.372,
    "rounds": 57,
    "rank": 167
   },
   {
    "name": "Morgane Metraux",
-   "skill": -0.37,
+   "skill": -0.374,
    "rounds": 74,
    "rank": 168
   },
   {
    "name": "Da Yeon Lee",
-   "skill": -0.386,
+   "skill": -0.39,
    "rounds": 8,
    "rank": 169
   },
   {
    "name": "Xiaowen Yin",
-   "skill": -0.394,
+   "skill": -0.397,
    "rounds": 43,
    "rank": 170
   },
   {
    "name": "Sofia Garcia",
-   "skill": -0.405,
+   "skill": -0.408,
    "rounds": 43,
    "rank": 171
   },
   {
    "name": "Mariel Galdiano",
-   "skill": -0.409,
+   "skill": -0.412,
    "rounds": 42,
    "rank": 172
   },
   {
    "name": "Albane Valenzuela",
-   "skill": -0.414,
+   "skill": -0.418,
    "rounds": 71,
    "rank": 173
   },
   {
    "name": "Madelene Sagstrom",
-   "skill": -0.433,
+   "skill": -0.437,
    "rounds": 72,
    "rank": 174
   },
   {
    "name": "Paula Reto",
-   "skill": -0.437,
+   "skill": -0.441,
    "rounds": 118,
    "rank": 175
   },
   {
    "name": "Isabella Fierro",
-   "skill": -0.443,
+   "skill": -0.446,
    "rounds": 23,
    "rank": 176
   },
   {
    "name": "Jeongeun Lee5",
-   "skill": -0.451,
+   "skill": -0.454,
    "rounds": 162,
    "rank": 177
   },
   {
    "name": "Caroline Masson",
-   "skill": -0.463,
+   "skill": -0.466,
    "rounds": 47,
    "rank": 178
   },
   {
    "name": "Rin Yoshida",
-   "skill": -0.464,
+   "skill": -0.468,
    "rounds": 8,
    "rank": 179
   },
   {
    "name": "Mimi Rhodes",
-   "skill": -0.466,
+   "skill": -0.47,
    "rounds": 63,
    "rank": 180
   },
   {
    "name": "Serena Aoki",
-   "skill": -0.468,
+   "skill": -0.471,
    "rounds": 7,
    "rank": 181
   },
   {
    "name": "Soomin Oh",
-   "skill": -0.473,
+   "skill": -0.475,
    "rounds": 6,
    "rank": 182
   },
   {
    "name": "Annabell Fuller",
-   "skill": -0.483,
+   "skill": -0.486,
    "rounds": 11,
    "rank": 183
   },
   {
    "name": "Mina Kreiter",
-   "skill": -0.501,
+   "skill": -0.503,
    "rounds": 28,
    "rank": 184
   },
   {
    "name": "Maude-Aimee LeBlanc",
-   "skill": -0.507,
+   "skill": -0.51,
    "rounds": 54,
    "rank": 185
   },
   {
    "name": "Yijia Ren",
-   "skill": -0.517,
+   "skill": -0.519,
    "rounds": 10,
    "rank": 186
   },
   {
    "name": "Alexandra Forsterling",
-   "skill": -0.524,
+   "skill": -0.527,
    "rounds": 14,
    "rank": 187
   },
   {
    "name": "Annabelle Pancake-Webb",
-   "skill": -0.535,
+   "skill": -0.537,
    "rounds": 7,
    "rank": 188
   },
   {
    "name": "Madison Young",
-   "skill": -0.56,
+   "skill": -0.563,
    "rounds": 47,
    "rank": 189
   },
   {
    "name": "Gianna Clemente",
-   "skill": -0.564,
+   "skill": -0.566,
    "rounds": 19,
    "rank": 190
   },
   {
    "name": "Megha Ganne",
-   "skill": -0.589,
+   "skill": -0.591,
    "rounds": 11,
    "rank": 191
   },
   {
    "name": "Alexa Pano",
-   "skill": -0.595,
+   "skill": -0.599,
    "rounds": 119,
    "rank": 192
-  },
-  {
-   "name": "Gabriela Ruffels",
-   "skill": -0.627,
-   "rounds": 106,
-   "rank": 193
-  },
-  {
-   "name": "Natasha Oon",
-   "skill": -0.629,
-   "rounds": 39,
-   "rank": 194
   },
   {
    "name": "Kaitlyn Papp Budde",
    "skill": -0.629,
    "rounds": 12,
+   "rank": 193
+  },
+  {
+   "name": "Gabriela Ruffels",
+   "skill": -0.63,
+   "rounds": 106,
+   "rank": 194
+  },
+  {
+   "name": "Natasha Oon",
+   "skill": -0.632,
+   "rounds": 39,
    "rank": 195
   },
   {
    "name": "Shuying Li",
-   "skill": -0.632,
+   "skill": -0.633,
    "rounds": 16,
    "rank": 196
   },
   {
    "name": "Hibiki Iriya",
-   "skill": -0.641,
+   "skill": -0.643,
    "rounds": 7,
    "rank": 197
   },
   {
    "name": "Gurleen Kaur",
-   "skill": -0.643,
+   "skill": -0.646,
    "rounds": 104,
    "rank": 198
   },
   {
    "name": "Anne Chen",
-   "skill": -0.654,
+   "skill": -0.656,
    "rounds": 17,
    "rank": 199
-  },
-  {
-   "name": "Liqi Zeng",
-   "skill": -0.655,
-   "rounds": 20,
-   "rank": 200
   },
   {
    "name": "Alana Uriell",
    "skill": -0.656,
    "rounds": 6,
+   "rank": 200
+  },
+  {
+   "name": "Liqi Zeng",
+   "skill": -0.657,
+   "rounds": 20,
    "rank": 201
   },
   {
    "name": "Polly Mack",
-   "skill": -0.664,
+   "skill": -0.667,
    "rounds": 74,
    "rank": 202
   },
   {
-   "name": "Lauren Walsh",
-   "skill": -0.671,
-   "rounds": 58,
+   "name": "Bronte Law",
+   "skill": -0.673,
+   "rounds": 25,
    "rank": 203
   },
   {
-   "name": "Bronte Law",
-   "skill": -0.672,
-   "rounds": 25,
+   "name": "Lauren Walsh",
+   "skill": -0.674,
+   "rounds": 58,
    "rank": 204
   },
   {
    "name": "Jaravee Boonchant",
-   "skill": -0.678,
+   "skill": -0.679,
    "rounds": 23,
    "rank": 205
   },
   {
    "name": "Lee-Anne Pace",
-   "skill": -0.682,
+   "skill": -0.681,
    "rounds": 9,
    "rank": 206
   },
   {
    "name": "Ashley Lau",
-   "skill": -0.682,
+   "skill": -0.681,
    "rounds": 8,
    "rank": 207
   },
   {
    "name": "Stephanie Kyriacou",
-   "skill": -0.691,
+   "skill": -0.694,
    "rounds": 105,
    "rank": 208
   },
   {
    "name": "Carolina Chacarra",
-   "skill": -0.697,
+   "skill": -0.7,
    "rounds": 37,
    "rank": 209
   },
   {
    "name": "Hinako Shibuno",
-   "skill": -0.699,
+   "skill": -0.702,
    "rounds": 107,
    "rank": 210
   },
   {
    "name": "Kumkang Park",
-   "skill": -0.727,
+   "skill": -0.729,
    "rounds": 69,
    "rank": 211
   },
   {
    "name": "Isi Gabsa",
-   "skill": -0.735,
+   "skill": -0.737,
    "rounds": 36,
    "rank": 212
   },
   {
    "name": "Yani Tseng",
-   "skill": -0.74,
+   "skill": -0.742,
    "rounds": 31,
    "rank": 213
   },
   {
    "name": "Georgia Hall",
-   "skill": -0.74,
+   "skill": -0.742,
    "rounds": 35,
    "rank": 214
   },
   {
-   "name": "Briana Chacon",
-   "skill": -0.75,
-   "rounds": 40,
+   "name": "Ai Suzuki",
+   "skill": -0.752,
+   "rounds": 10,
    "rank": 215
   },
   {
-   "name": "Ai Suzuki",
-   "skill": -0.751,
-   "rounds": 10,
+   "name": "Briana Chacon",
+   "skill": -0.753,
+   "rounds": 40,
    "rank": 216
   },
   {
    "name": "Alessandra Fanali",
-   "skill": -0.76,
+   "skill": -0.759,
    "rounds": 8,
    "rank": 217
   },
   {
-   "name": "Yahui Zhang",
+   "name": "Dasom Ma",
    "skill": -0.763,
-   "rounds": 77,
+   "rounds": 6,
    "rank": 218
   },
   {
-   "name": "Jennifer Chang",
-   "skill": -0.765,
-   "rounds": 20,
+   "name": "Yahui Zhang",
+   "skill": -0.766,
+   "rounds": 77,
    "rank": 219
   },
   {
-   "name": "Dasom Ma",
-   "skill": -0.765,
-   "rounds": 6,
+   "name": "Jennifer Chang",
+   "skill": -0.766,
+   "rounds": 20,
    "rank": 220
   },
   {
    "name": "Pernilla Lindberg",
-   "skill": -0.77,
+   "skill": -0.768,
    "rounds": 11,
    "rank": 221
   },
   {
-   "name": "Laetitia Beck",
+   "name": "Dottie Ardina",
    "skill": -0.771,
-   "rounds": 33,
+   "rounds": 9,
    "rank": 222
   },
   {
-   "name": "Dottie Ardina",
+   "name": "Laetitia Beck",
    "skill": -0.773,
-   "rounds": 9,
+   "rounds": 33,
    "rank": 223
   },
   {
@@ -1349,61 +1349,61 @@
   },
   {
    "name": "Heather Lin",
-   "skill": -0.79,
+   "skill": -0.788,
    "rounds": 14,
    "rank": 225
   },
   {
    "name": "Sung Hyun Park",
-   "skill": -0.797,
+   "skill": -0.799,
    "rounds": 46,
    "rank": 226
   },
   {
    "name": "Aline Krauter",
-   "skill": -0.802,
+   "skill": -0.804,
    "rounds": 61,
    "rank": 227
   },
   {
    "name": "Emma Spitz",
-   "skill": -0.806,
+   "skill": -0.807,
    "rounds": 14,
    "rank": 228
   },
   {
    "name": "Brianna Do",
-   "skill": -0.813,
+   "skill": -0.816,
    "rounds": 70,
    "rank": 229
   },
   {
-   "name": "Linnea Strom",
-   "skill": -0.819,
-   "rounds": 96,
+   "name": "Yue Ren",
+   "skill": -0.816,
+   "rounds": 9,
    "rank": 230
   },
   {
-   "name": "Yue Ren",
-   "skill": -0.819,
-   "rounds": 9,
+   "name": "Nuria Iturrioz",
+   "skill": -0.818,
+   "rounds": 6,
    "rank": 231
   },
   {
-   "name": "Nuria Iturrioz",
-   "skill": -0.82,
-   "rounds": 6,
+   "name": "Linnea Strom",
+   "skill": -0.822,
+   "rounds": 96,
    "rank": 232
   },
   {
    "name": "Menghan Li",
-   "skill": -0.823,
+   "skill": -0.822,
    "rounds": 8,
    "rank": 233
   },
   {
    "name": "Caley McGinty",
-   "skill": -0.827,
+   "skill": -0.829,
    "rounds": 47,
    "rank": 234
   },
@@ -1421,55 +1421,55 @@
   },
   {
    "name": "Muni He",
-   "skill": -0.841,
+   "skill": -0.843,
    "rounds": 56,
    "rank": 237
   },
   {
    "name": "Shinsil Bang",
-   "skill": -0.846,
+   "skill": -0.845,
    "rounds": 8,
    "rank": 238
   },
   {
    "name": "Bailey Tardy",
-   "skill": -0.855,
+   "skill": -0.857,
    "rounds": 61,
    "rank": 239
   },
   {
    "name": "Helen Briem",
-   "skill": -0.871,
+   "skill": -0.874,
    "rounds": 37,
    "rank": 240
   },
   {
    "name": "Gigi Stoll",
-   "skill": -0.875,
+   "skill": -0.877,
    "rounds": 63,
    "rank": 241
   },
   {
    "name": "Lilia Vu",
-   "skill": -0.903,
+   "skill": -0.906,
    "rounds": 91,
    "rank": 242
   },
   {
    "name": "Zixuan Wang",
-   "skill": -0.914,
+   "skill": -0.912,
    "rounds": 12,
    "rank": 243
   },
   {
    "name": "Maria Fassi",
-   "skill": -0.932,
+   "skill": -0.931,
    "rounds": 23,
    "rank": 244
   },
   {
    "name": "Daniela Darquea",
-   "skill": -0.934,
+   "skill": -0.936,
    "rounds": 43,
    "rank": 245
   },
@@ -1481,32 +1481,32 @@
   },
   {
    "name": "Austin Ernst",
-   "skill": -0.957,
+   "skill": -0.956,
    "rounds": 13,
    "rank": 247
   },
   {
-   "name": "Ilhee Lee",
-   "skill": -1.005,
-   "rounds": 50,
+   "name": "Chloe Williams",
+   "skill": -1.006,
+   "rounds": 6,
    "rank": 248
   },
   {
-   "name": "Emma McMyler",
-   "skill": -1.006,
-   "rounds": 34,
+   "name": "Ilhee Lee",
+   "skill": -1.007,
+   "rounds": 50,
    "rank": 249
   },
   {
-   "name": "Riley Smyth",
-   "skill": -1.01,
-   "rounds": 24,
+   "name": "Emma McMyler",
+   "skill": -1.008,
+   "rounds": 34,
    "rank": 250
   },
   {
-   "name": "Chloe Williams",
-   "skill": -1.01,
-   "rounds": 6,
+   "name": "Riley Smyth",
+   "skill": -1.011,
+   "rounds": 24,
    "rank": 251
   },
   {
@@ -1516,123 +1516,123 @@
    "rank": 252
   },
   {
-   "name": "Camille Boyd",
+   "name": "Min Lee",
    "skill": -1.037,
-   "rounds": 24,
+   "rounds": 7,
    "rank": 253
+  },
+  {
+   "name": "Camille Boyd",
+   "skill": -1.038,
+   "rounds": 24,
+   "rank": 254
+  },
+  {
+   "name": "Trichat Cheenglab",
+   "skill": -1.039,
+   "rounds": 8,
+   "rank": 255
   },
   {
    "name": "Juniper Jang",
    "skill": -1.04,
    "rounds": 51,
-   "rank": 254
-  },
-  {
-   "name": "Min Lee",
-   "skill": -1.042,
-   "rounds": 7,
-   "rank": 255
-  },
-  {
-   "name": "Trichat Cheenglab",
-   "skill": -1.043,
-   "rounds": 8,
    "rank": 256
   },
   {
    "name": "Laura Fuenfstueck",
-   "skill": -1.052,
+   "skill": -1.047,
    "rounds": 7,
    "rank": 257
   },
   {
-   "name": "Benedetta Moresco",
-   "skill": -1.053,
-   "rounds": 103,
+   "name": "Cheyenne Knight",
+   "skill": -1.051,
+   "rounds": 22,
    "rank": 258
   },
   {
-   "name": "Cheyenne Knight",
-   "skill": -1.054,
-   "rounds": 22,
+   "name": "Benedetta Moresco",
+   "skill": -1.055,
+   "rounds": 103,
    "rank": 259
   },
   {
    "name": "Wichanee Meechai",
-   "skill": -1.065,
+   "skill": -1.063,
    "rounds": 34,
    "rank": 260
   },
   {
    "name": "Ingrid Lindblad",
-   "skill": -1.07,
+   "skill": -1.073,
    "rounds": 108,
    "rank": 261
   },
   {
    "name": "Dorthea Forbrigd",
-   "skill": -1.079,
+   "skill": -1.074,
    "rounds": 7,
    "rank": 262
   },
   {
    "name": "Brittany Lincicome",
-   "skill": -1.079,
+   "skill": -1.076,
    "rounds": 18,
    "rank": 263
   },
   {
-   "name": "Celine Borge",
-   "skill": -1.082,
-   "rounds": 91,
+   "name": "Xingtong Chen",
+   "skill": -1.078,
+   "rounds": 8,
    "rank": 264
   },
   {
-   "name": "Xingtong Chen",
+   "name": "Brianna Navarrosa",
    "skill": -1.083,
-   "rounds": 8,
+   "rounds": 9,
    "rank": 265
   },
   {
-   "name": "Brianna Navarrosa",
-   "skill": -1.085,
-   "rounds": 9,
+   "name": "Celine Borge",
+   "skill": -1.084,
+   "rounds": 91,
    "rank": 266
   },
   {
    "name": "Hyejun Park",
-   "skill": -1.086,
+   "skill": -1.084,
    "rounds": 6,
    "rank": 267
   },
   {
    "name": "Cocona Sakurai",
-   "skill": -1.09,
+   "skill": -1.091,
    "rounds": 30,
    "rank": 268
   },
   {
    "name": "Nana Suganuma",
-   "skill": -1.099,
+   "skill": -1.097,
    "rounds": 7,
    "rank": 269
   },
   {
-   "name": "Yuka Saso",
-   "skill": -1.1,
-   "rounds": 91,
+   "name": "Lauren Morris",
+   "skill": -1.099,
+   "rounds": 26,
    "rank": 270
+  },
+  {
+   "name": "Yuka Saso",
+   "skill": -1.102,
+   "rounds": 91,
+   "rank": 271
   },
   {
    "name": "Stephanie Meadow",
    "skill": -1.102,
    "rounds": 30,
-   "rank": 271
-  },
-  {
-   "name": "Lauren Morris",
-   "skill": -1.102,
-   "rounds": 26,
    "rank": 272
   },
   {
@@ -1643,55 +1643,55 @@
   },
   {
    "name": "Jeneath Wong",
-   "skill": -1.12,
+   "skill": -1.114,
    "rounds": 7,
    "rank": 274
   },
   {
    "name": "Luna Sobron Galmes",
-   "skill": -1.127,
+   "skill": -1.122,
    "rounds": 6,
    "rank": 275
   },
   {
    "name": "Stacy Lewis",
-   "skill": -1.127,
+   "skill": -1.126,
    "rounds": 44,
    "rank": 276
   },
   {
    "name": "Xiang Sui",
-   "skill": -1.165,
+   "skill": -1.162,
    "rounds": 12,
    "rank": 277
   },
   {
    "name": "Nicole Felce",
-   "skill": -1.167,
+   "skill": -1.162,
    "rounds": 6,
    "rank": 278
   },
   {
    "name": "Eun-Hee Ji",
-   "skill": -1.186,
+   "skill": -1.183,
    "rounds": 26,
    "rank": 279
   },
   {
    "name": "Runzhi Pang",
-   "skill": -1.188,
+   "skill": -1.184,
    "rounds": 11,
    "rank": 280
   },
   {
    "name": "Zining An",
-   "skill": -1.199,
+   "skill": -1.194,
    "rounds": 9,
    "rank": 281
   },
   {
    "name": "Miyu Sato",
-   "skill": -1.204,
+   "skill": -1.201,
    "rounds": 11,
    "rank": 282
   },
@@ -1703,7 +1703,7 @@
   },
   {
    "name": "Sarah Kemp",
-   "skill": -1.212,
+   "skill": -1.208,
    "rounds": 23,
    "rank": 284
   },
@@ -1715,200 +1715,200 @@
   },
   {
    "name": "Hira Naveed",
-   "skill": -1.213,
+   "skill": -1.214,
    "rounds": 70,
    "rank": 286
   },
   {
    "name": "Natthakritta Vongtaveelap",
-   "skill": -1.27,
+   "skill": -1.264,
    "rounds": 8,
    "rank": 287
   },
   {
    "name": "Ziyan Meng",
-   "skill": -1.284,
+   "skill": -1.279,
    "rounds": 6,
    "rank": 288
   },
   {
    "name": "Liyana Durisic",
-   "skill": -1.286,
+   "skill": -1.282,
    "rounds": 8,
    "rank": 289
   },
   {
    "name": "Lauren Kim",
-   "skill": -1.287,
+   "skill": -1.283,
    "rounds": 8,
    "rank": 290
   },
   {
    "name": "Kelsey Bennett",
-   "skill": -1.3,
+   "skill": -1.293,
    "rounds": 6,
    "rank": 291
   },
   {
    "name": "Kate Smith-Stroh",
-   "skill": -1.314,
+   "skill": -1.313,
    "rounds": 50,
    "rank": 292
   },
   {
    "name": "Pranavi Urs",
-   "skill": -1.327,
+   "skill": -1.32,
    "rounds": 6,
    "rank": 293
   },
   {
-   "name": "Lauren Tenuta",
-   "skill": -1.365,
-   "rounds": 64,
+   "name": "Anna Foster",
+   "skill": -1.364,
+   "rounds": 7,
    "rank": 294
   },
   {
-   "name": "Anna Foster",
-   "skill": -1.37,
-   "rounds": 7,
+   "name": "Lauren Tenuta",
+   "skill": -1.366,
+   "rounds": 64,
    "rank": 295
   },
   {
    "name": "Malia Nam",
-   "skill": -1.397,
+   "skill": -1.387,
    "rounds": 9,
    "rank": 296
   },
   {
    "name": "Fatima Fernandez Cano",
-   "skill": -1.402,
+   "skill": -1.393,
    "rounds": 13,
    "rank": 297
   },
   {
    "name": "Brittany Altomare",
-   "skill": -1.403,
+   "skill": -1.399,
    "rounds": 29,
    "rank": 298
   },
   {
    "name": "Adela Cernousek",
-   "skill": -1.409,
+   "skill": -1.407,
    "rounds": 41,
    "rank": 299
   },
   {
    "name": "Katie Cranston",
-   "skill": -1.427,
+   "skill": -1.418,
    "rounds": 6,
    "rank": 300
   },
   {
    "name": "Daniela Iacobelli",
-   "skill": -1.478,
+   "skill": -1.467,
    "rounds": 8,
    "rank": 301
   },
   {
    "name": "Dani Holmqvist",
-   "skill": -1.487,
+   "skill": -1.483,
    "rounds": 24,
    "rank": 302
   },
   {
    "name": "Jenny Coleman",
-   "skill": -1.516,
+   "skill": -1.505,
    "rounds": 9,
    "rank": 303
   },
   {
    "name": "Haeji Kang",
-   "skill": -1.539,
+   "skill": -1.537,
    "rounds": 48,
    "rank": 304
   },
   {
    "name": "Anne van Dam",
-   "skill": -1.563,
+   "skill": -1.553,
    "rounds": 7,
    "rank": 305
+  },
+  {
+   "name": "Su Oh",
+   "skill": -1.588,
+   "rounds": 6,
+   "rank": 306
   },
   {
    "name": "Moriya Jutanugarn",
    "skill": -1.6,
    "rounds": 59,
-   "rank": 306
+   "rank": 307
   },
   {
    "name": "Danielle Kang",
    "skill": -1.6,
    "rounds": 59,
-   "rank": 307
-  },
-  {
-   "name": "Leah John",
-   "skill": -1.6,
-   "rounds": 18,
    "rank": 308
-  },
-  {
-   "name": "Ssu-Chia Cheng",
-   "skill": -1.6,
-   "rounds": 27,
-   "rank": 309
-  },
-  {
-   "name": "Darcey Harry",
-   "skill": -1.6,
-   "rounds": 14,
-   "rank": 310
-  },
-  {
-   "name": "Maria Torres",
-   "skill": -1.6,
-   "rounds": 6,
-   "rank": 311
-  },
-  {
-   "name": "Natalie Gulbis",
-   "skill": -1.6,
-   "rounds": 7,
-   "rank": 312
-  },
-  {
-   "name": "Christina Kim",
-   "skill": -1.6,
-   "rounds": 10,
-   "rank": 313
-  },
-  {
-   "name": "Su Oh",
-   "skill": -1.6,
-   "rounds": 6,
-   "rank": 314
-  },
-  {
-   "name": "Katherine Perry-Hamski",
-   "skill": -1.6,
-   "rounds": 6,
-   "rank": 315
-  },
-  {
-   "name": "Alena Sharp",
-   "skill": -1.6,
-   "rounds": 36,
-   "rank": 316
   },
   {
    "name": "Yuai Ji",
    "skill": -1.6,
    "rounds": 16,
-   "rank": 317
+   "rank": 309
+  },
+  {
+   "name": "Leah John",
+   "skill": -1.6,
+   "rounds": 18,
+   "rank": 310
+  },
+  {
+   "name": "Ssu-Chia Cheng",
+   "skill": -1.6,
+   "rounds": 27,
+   "rank": 311
   },
   {
    "name": "Sherman Santiwiwatthanaphong",
    "skill": -1.6,
    "rounds": 6,
+   "rank": 312
+  },
+  {
+   "name": "Darcey Harry",
+   "skill": -1.6,
+   "rounds": 14,
+   "rank": 313
+  },
+  {
+   "name": "Maria Torres",
+   "skill": -1.6,
+   "rounds": 6,
+   "rank": 314
+  },
+  {
+   "name": "Natalie Gulbis",
+   "skill": -1.6,
+   "rounds": 7,
+   "rank": 315
+  },
+  {
+   "name": "Christina Kim",
+   "skill": -1.6,
+   "rounds": 10,
+   "rank": 316
+  },
+  {
+   "name": "Katherine Perry-Hamski",
+   "skill": -1.6,
+   "rounds": 6,
+   "rank": 317
+  },
+  {
+   "name": "Alena Sharp",
+   "skill": -1.6,
+   "rounds": 36,
    "rank": 318
   },
   {
